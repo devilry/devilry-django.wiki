@@ -1,1 +1,3 @@
-Nothing here yet.. Check out the our website ("http://devilry.github.com":http://devilry.github.com).
+Nothing here yet, but feel free to contribute!
+
+Check out the our website ("http://devilry.github.com":http://devilry.github.com) for information about Devilry and documentation.
