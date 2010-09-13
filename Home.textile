@@ -1,3 +1,1 @@
-This is a forked repository. Have a look at
-        "espenak's devilry-django wiki":/espenak/devilry-django
-        for more information.
+Nothing here yet.. Check out the our website ("http://devilry.github.com":http://devilry.github.com).
