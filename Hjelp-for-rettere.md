@@ -1,4 +1,8 @@
-# BUGS og ISSUES
+# Hjelp for rettere
+
+Vi anbefaler dere å benytte en google chrome, safari eller firefox til rettingen ettersom de enkelt og greit er testet best, men det bør fungere med alle moderne nettlesere.
+
+## BUGS og ISSUES
 
 Det er en del småbugs i systemet. De dere må være obs på er:
 
@@ -6,11 +10,11 @@ Det er en del småbugs i systemet. De dere må være obs på er:
 > * [Bugs og issues i studentgrensesnittet](https://github.com/devilry/devilry-django/issues/labels/web-student) i tilfelle dere får spørsmål fra studentene.
 
 
-# Et litt spesielt konsept: Grupper
+## Et litt spesielt konsept: Grupper
 En ting som kan forvirre med devilry er at studentene alltid er i en gruppe på en oppgave, selv om de er alene i gruppen. Så når vi sier "en gruppe", betyr det en student i inf1010.
 
 
-# Intro til webinterfacet
+## Intro til webinterfacet
 Tanken bak webinterfacet til examiner er at man begynner på dashboardet og velger "Show delivery/Create feedback" på en oppgave under overskriften "not corrected". Det har ingen ting å si hvem du begynner med, men du kan sortere etter når siste innlevering ble gjort.
 
 Å rette oppgavene bør være selvforklarende, men pass på å gjør en preview av feedback før du publiserer (ihvertfall inntil du blir litt trygg på restructured text).
@@ -18,28 +22,28 @@ Tanken bak webinterfacet til examiner er at man begynner på dashboardet og velg
 En student kan levere så mange ganger han/hun vil, og du må bestemme hvilken innlevering du skal rette (vanligvis den siste). Hvis en student har levert mer enn en gang får du opp en egen boks på høyre side over Delivery-boksen med liste over disse, hvor den du er på nå er uthevet.
 
 
-## Hva skjer når jeg publiserer feedback?
+### Hva skjer når jeg publiserer feedback?
 Studenten får en mail, og gruppen lukkes (se under).
 
 
-## Deadlines og lukking av grupper
+### Deadlines og lukking av grupper
 Studentene har allerede levert på en deadline som jeg satt på alle gruppene. Når du underkjenner en oppgave får du opp en boks hvor du får valget mellom å lukke gruppen eller å lage en deadline. Hvis studenten skal få flere forsøk lager du en deadline. Hvis du vil stryke studenten er det bare å lukke gruppen.
 
 At en gruppe er lukket betyr at den er ferdig rettet, og at "karakteren" på siste feedback er endelig. Gruppen lukkes automatisk når du publiserer en godkjent feedback. Du kan åpne og lukke grupper så mange ganger du vil.
 
 
-## Retting av forsøk nummer 2 og 3
+### Retting av forsøk nummer 2 og 3
 Så fort drift restarter webserveren vil den nye patchen som får retting av flere forsøk til å fungere like smooth som retting av første forsøk. Du vil få en ny boks på dashboardet så fort minst en gruppe har levert en oppgave hvor:
 
 > 1. Deadlinen du satt er utgått
 > 2. Innleveringstiden er nyere enn tidpunktet da du publiserte feedback på forrige forsøk.
 
 
-## Quirks
+### Quirks
 Deadlines er ikke knyttet til innleveringer på noe som helst vis (de er bare et timestamp). Det betyr at hvis en student leverer 1 sekund etter en deadline, og du lager en ny deadline vil det se ut som om at innleveringen hører inn under den nye deadlinen.
 
 
-# Retting med kommandolinjeklient
+## Retting med kommandolinjeklient
 
 Dokumentasjon ligger på: [http://devilry.github.com/dev/user/xmlrpc_client.html](http://devilry.github.com/dev/user/xmlrpc_client.html). Ta også en titt på [bugs og issues i kommandolinjeklienten](https://github.com/devilry/devilry-django/issues/labels/cli).
 
