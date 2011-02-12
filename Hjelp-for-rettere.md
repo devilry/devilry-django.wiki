@@ -27,7 +27,7 @@ Studenten får en mail, og gruppen lukkes (se under).
 
 
 ### Deadlines og lukking av grupper
-Studentene har allerede levert på en deadline som jeg satt på alle gruppene. Når du underkjenner en oppgave får du opp en boks hvor du får valget mellom å lukke gruppen eller å lage en deadline. Hvis studenten skal få flere forsøk lager du en deadline. Hvis du vil stryke studenten er det bare å lukke gruppen.
+Når du begynner å rette vil som oftest alle gruppene dine allerede ha en deadline som er satt av en admin. Når du underkjenner en oppgave får du opp en boks hvor du får valget mellom å lukke gruppen eller å lage en deadline. Hvis studenten skal få flere forsøk lager du en deadline. Hvis du vil stryke studenten er det bare å lukke gruppen.
 
 At en gruppe er lukket betyr at den er ferdig rettet, og at "karakteren" på siste feedback er endelig. Gruppen lukkes automatisk når du publiserer en godkjent feedback. Du kan åpne og lukke grupper så mange ganger du vil.
 
