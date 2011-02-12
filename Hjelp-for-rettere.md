@@ -51,7 +51,7 @@ For retting på UiO er server url-en du skal bruke i kommandoen `devilry-examine
 https://devilry.ifi.uio.no/django/main
 Du skal bruke login-kommandoen "formlogin".
 
-Kommandolinjeklienten har 2 kjipe begrensninger: Den støtter hverken lukking av grupper eller å lage nye deadlines.
+Kommandolinjeklienten har **2 kjipe begrensninger**: Den støtter hverken lukking av grupper eller å lage nye deadlines.
 Det man kan gjøre for å kommer rundt dette er å ta mange på en gang.
 Gå til ``Dashboard->Examiner->Assignments->obligN``. Velg de du vil lukke eller lage ny deadline til (du har
 etpar nytting filter for å skille de ut). Velg så ``Actions->Close groups`` eller ``Actions->Create/replace deadline``.
