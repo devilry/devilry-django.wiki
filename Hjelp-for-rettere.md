@@ -11,7 +11,7 @@ Det er en del småbugs i systemet. De dere må være obs på er:
 
 
 ## Et litt spesielt konsept: Grupper
-En ting som kan forvirre med devilry er at studentene alltid er i en gruppe på en oppgave, selv om de er alene i gruppen. Så når vi sier "en gruppe", betyr det ofte bare en Student.
+En ting som kan forvirre med devilry er at studentene alltid er i en gruppe på en oppgave, selv om de er alene i gruppen. Så når vi sier "en gruppe", betyr det ofte bare en student.
 
 
 ## Intro til webinterfacet
