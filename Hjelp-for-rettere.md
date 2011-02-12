@@ -54,4 +54,4 @@ Dere skal bruke login-kommandoen "formlogin".
 Kommandolinjeklienten har en kjip begrensning: Den støtter ikke lukking av grupper.
 Det man kan gjøre for å kommer rundt dette er å lukke mange på en gang.
 Gå til ``Dashboard->Examiner->Assignments->obligN``. Velg de du vil lukke (du har
-etpar nytting filter for å skille de ut). Velg så Actions->Close groups.
+etpar nytting filter for å skille de ut). Velg så ``Actions->Close groups``.
