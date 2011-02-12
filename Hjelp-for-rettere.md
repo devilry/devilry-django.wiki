@@ -33,7 +33,7 @@ At en gruppe er lukket betyr at den er ferdig rettet, og at "karakteren" på sis
 
 
 ### Retting av forsøk nummer 2 og 3
-Så fort drift restarter webserveren vil den nye patchen som får retting av flere forsøk til å fungere like smooth som retting av første forsøk. Du vil få en ny boks på dashboardet så fort minst en gruppe har levert en oppgave hvor:
+Du vil få en ny boks på dashboardet så fort minst en gruppe har levert en oppgave hvor:
 
 > 1. Deadlinen du satt er utgått
 > 2. Innleveringstiden er nyere enn tidpunktet da du publiserte feedback på forrige forsøk.
