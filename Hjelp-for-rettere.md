@@ -47,9 +47,9 @@ Deadlines er ikke knyttet til innleveringer på noe som helst vis (de er bare et
 
 Dokumentasjon ligger på: [http://devilry.github.com/dev/user/xmlrpc_client.html](http://devilry.github.com/dev/user/xmlrpc_client.html). Ta også en titt på [bugs og issues i kommandolinjeklienten](https://github.com/devilry/devilry-django/issues/labels/cli).
 
-Server url-en dere skal bruke i kommandoen `devilry-examiner.py init` er: 
+For retting på UiO er server url-en du skal bruke i kommandoen `devilry-examiner.py init`: 
 https://devilry.ifi.uio.no/django/main
-Dere skal bruke login-kommandoen "formlogin".
+Du skal bruke login-kommandoen "formlogin".
 
 Kommandolinjeklienten har en kjip begrensning: Den støtter ikke lukking av grupper.
 Det man kan gjøre for å kommer rundt dette er å lukke mange på en gang.
