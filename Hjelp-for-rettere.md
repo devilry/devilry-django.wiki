@@ -1,6 +1,6 @@
 # Hjelp for rettere
 
-Vi anbefaler dere å benytte en google chrome, safari eller firefox til rettingen ettersom de enkelt og greit er testet best, men det bør fungere med alle moderne nettlesere.
+Vi anbefaler dere å benytte Google Chrome, safari eller Firefox til rettingen ettersom de enkelt og greit er testet best, men det bør fungere med alle moderne nettlesere.
 
 ## BUGS og ISSUES
 
