@@ -38,6 +38,13 @@ Du vil få en ny boks på dashboardet så fort minst en gruppe har levert en opp
 > 1. Deadlinen du satt er utgått
 > 2. Innleveringstiden er nyere enn tidpunktet da du publiserte feedback på forrige forsøk.
 
+### Laste ned alle oppgaver
+
+Fra dashboardet velg:"Assignments->(oppgave)". Velg de oppgavene du vil laste ned, og klikk "Actions->Download deliveries as ZIP/TAR". Du kan f.eks. filtrere vekk alle med status "No deliveries", og klikke på checkboksen øverst i tabellen for å velge alle gruppene.
+
+### Publisere mange på en gang
+
+Så å si fremgangsmåte som for å laste ned alle oppgaver. Velg "Publish latest feedback".
 
 ### Quirks
 Deadlines er ikke knyttet til innleveringer på noe som helst vis (de er bare et timestamp). Det betyr at hvis en student leverer 1 sekund etter en deadline, og du lager en ny deadline vil det se ut som om at innleveringen hører inn under den nye deadlinen.
