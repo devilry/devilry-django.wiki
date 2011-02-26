@@ -40,7 +40,7 @@ Du vil få en ny boks på dashboardet så fort minst en gruppe har levert en opp
 
 ### Laste ned alle oppgaver
 
-Fra dashboardet velg:"Assignments->(oppgave)". Velg de oppgavene du vil laste ned, og klikk "Actions->Download deliveries as ZIP/TAR". Du kan f.eks. filtrere vekk alle med status "No deliveries", og klikke på checkboksen øverst i tabellen for å velge alle gruppene.
+Fra dashboardet velg:``Assignments->(oppgave)``. Velg de oppgavene du vil laste ned, og klikk ``Actions->Download deliveries as ZIP/TAR``. Du kan f.eks. filtrere vekk alle med status "No deliveries", og klikke på checkboksen øverst i tabellen for å velge alle gruppene.
 
 ### Publisere mange på en gang
 
