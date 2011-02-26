@@ -58,6 +58,8 @@ For retting på UiO er server url-en du skal bruke i kommandoen `devilry-examine
 https://devilry.ifi.uio.no/django/main
 Du skal bruke login-kommandoen "formlogin".
 
+Hvis du vil sitte på en UiO-maskin og rette oppgaver kan du [lese denne guiden](http://folk.uio.no/fredva/xmlrpc_client_howto.txt) hvis du ikke vil sette det opp manuelt på ditt eget hjemmeområde.
+
 Kommandolinjeklienten har **2 kjipe begrensninger**: Den støtter hverken lukking av grupper eller å lage nye deadlines.
 Det man kan gjøre for å kommer rundt dette er å ta mange på en gang.
 Gå til ``Dashboard->Examiner->Assignments->obligN``. Velg de du vil lukke eller lage ny deadline til (du har
