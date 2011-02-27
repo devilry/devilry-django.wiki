@@ -23,7 +23,7 @@ En student kan levere så mange ganger han/hun vil, og du må bestemme hvilken i
 
 
 ### Hva skjer når jeg publiserer feedback?
-Studenten får en mail, og gruppen lukkes (se under).
+Studenten får en mail, og gruppen lukkes hvis oppgaven er godkjent (se under).
 
 
 ### Deadlines og lukking av grupper
