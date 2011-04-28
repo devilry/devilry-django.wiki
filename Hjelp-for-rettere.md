@@ -56,7 +56,9 @@ Dokumentasjon ligger på: [http://devilry.github.com/dev/user/xmlrpc_client.html
 
 For retting på UiO er server url-en du skal bruke i kommandoen 
 `devilry-examiner.py init https://devilry.ifi.uio.no/django/main`
-Du skal bruke login-kommandoen "formlogin".
+
+Du skal bruke login-kommandoen "formlogin":
+`devilry-examiner.py formlogin [-u username]`
 
 Hvis du vil sitte på en UiO-maskin og rette oppgaver kan du [lese denne guiden](http://folk.uio.no/fredva/xmlrpc_client_howto.txt) hvis du ikke vil sette det opp manuelt på ditt eget hjemmeområde.
 
