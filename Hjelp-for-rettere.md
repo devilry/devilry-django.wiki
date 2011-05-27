@@ -6,8 +6,8 @@ Vi anbefaler dere å benytte Google Chrome, safari eller Firefox til rettingen e
 
 Det er en del småbugs i systemet. De dere må være obs på er:
 
-> * [Bugs og issues i rettergrensesnittet](https://github.com/devilry/devilry-django/issues/labels/web-examiner) 
-> * [Bugs og issues i studentgrensesnittet](https://github.com/devilry/devilry-django/issues/labels/web-student) i tilfelle dere får spørsmål fra studentene.
+* [Bugs og issues i rettergrensesnittet](https://github.com/devilry/devilry-django/issues/labels/web-examiner) 
+* [Bugs og issues i studentgrensesnittet](https://github.com/devilry/devilry-django/issues/labels/web-student) i tilfelle dere får spørsmål fra studentene.
 
 
 ## Et litt spesielt konsept: Grupper
