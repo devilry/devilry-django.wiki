@@ -16,4 +16,17 @@ The administration interface is our _most_ complex and _least_ prioritized inter
 
 
 # Developer documentation
-Coming soon
+
+Getting started:
+
+* [Learn Python](http://docs.python.org/tutorial/index.html)
+* [Learn Django](https://docs.djangoproject.com/en/dev/intro/tutorial01/)
+* Learn web standards (HTML, CSS, JavaScript):
+** [w3schools](http://w3schools.com/) has many good tutorials and references.
+** [W3C](http://www.w3.org/) is the community that develops standards for the web.
+** The [Mozilla JavaScript page](https://developer.mozilla.org/en/JavaScript) has good language reference.
+** [A list apart](http://www.alistapart.com/) has many good guides.
+* Play with Devilry:
+** [Checkout the Devilry source code](https://github.com/devilry/devilry-django)
+** [Read the devilry docs](http://devilry.github.com/devilry-django/dev/)
+** Devilry is a set of Django applications, so all you really need is the Django docs.
