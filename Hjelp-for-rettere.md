@@ -52,7 +52,7 @@ Deadlines er ikke knyttet til innleveringer på noe som helst vis (de er bare et
 
 ## Retting med kommandolinjeklient
 
-Dokumentasjon ligger på: [http://devilry.github.com/dev/user/xmlrpc_client.html](http://devilry.github.com/dev/user/xmlrpc_client.html). Ta også en titt på [bugs og issues i kommandolinjeklienten](https://github.com/devilry/devilry-django/issues/labels/cli).
+Dokumentasjon ligger på: [http://devilry.github.com/dev/user/xmlrpc_client.html](http://devilry.github.com/dev/user/xmlrpc_client.html). Ta også en titt på [bugs og issues i kommandolinjeklienten](https://github.com/devilry/devilry-django/issues?labels=commandline-client).
 
 For retting på UiO er server url-en du skal bruke i kommandoen 
 `devilry-examiner.py init https://devilry.ifi.uio.no/django/main`
