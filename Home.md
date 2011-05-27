@@ -29,4 +29,4 @@ Getting started:
 * Play with Devilry:
   * [Checkout the Devilry source code](https://github.com/devilry/devilry-django)
   * [Read the devilry docs](http://devilry.github.com/devilry-django/dev/)
-  * Devilry is a set of Django applications, so all you really need is the Django docs.
+  * Devilry is a set of Django applications, so all you really need is the [Django docs](https://docs.djangoproject.com/en/dev/).
