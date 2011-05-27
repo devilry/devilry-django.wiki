@@ -17,4 +17,4 @@ The administration interface is our _most_ complex and _least_ prioritized inter
 
 # Developer documentation
 
-* [[Help us develop Devilry]]
+* [[Getting started (for new developers)]]
