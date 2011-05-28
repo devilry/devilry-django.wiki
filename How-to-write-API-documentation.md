@@ -14,12 +14,12 @@ module is:
 You can find lots of examples in the [devilry sourcecode](https://github.com/devilry/devilry-django).
 `docs/core.models.rst`, which documents [devilry.core.models](http://github.com/devilry/devilry-django/blob/master/devilry/core/models.py), is a good example.
 
+## Guidelines
+We prefer a howto/examples in addition to API-docs (see `docs/grade-plugins.rst` for an example.)
 
 ## How documentation is organized
-
 Documentation lives `docs/`. Each topic is in a separate file. New files must
 be added to both _toctree_ and the overview in `index.rst`.
-
 
 ## Required software
 You will need a newer version of Sphinx, at least version 1.
