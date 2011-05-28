@@ -1,0 +1,1 @@
+The devilry website is in the [devilry.github.com](https://github.com/devilry/devilry.github.com) repository. Only a few people have access to this repo, however you can post an [issue](https://github.com/devilry/devilry-django/issues) if you find any errors, or if you want to suggest any changes to the website.
