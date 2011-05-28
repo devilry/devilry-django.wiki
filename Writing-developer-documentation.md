@@ -1,0 +1,28 @@
+Devilry is documented the [Sphinx](http://sphinx.pocoo.org/) documentation generator. You need to learn
+how to write _restructured text_ and how to use the Sphinx-specific
+_restructured text_-directives. All of this is documented on the [Sphinx website](http://sphinx.pocoo.org/).
+
+The most relevant Sphinx documentation if you are just documenting a python
+module is:
+
+* [reStructuredText Primer](http://sphinx.pocoo.org/rest.html)
+* [Module-specific markup](http://sphinx.pocoo.org/markup/desc.html)
+* [Include documentation from docstrings](http://sphinx.pocoo.org/ext/autodoc.html)
+* [Notes, warnings, seealso ...] (http://sphinx.pocoo.org/markup/para.html)
+* [Cross-references](http://sphinx.pocoo.org/markup/inline.html)
+
+You can find lots of examples in the [devilry sourcecode](https://github.com/devilry/devilry-django).
+The devilry data-model file, [devilry.core.models.py](http://github.com/devilry/devilry-django/blob/master/devilry/core/models.py), is a good example.
+
+
+## How documentation is organized
+
+Documentation lives `docs/`. Each topic is in a separate file. New files must
+be added to both _toctree_ and the overview in `index.rst`.
+
+
+## Required software
+You will need a newer version of Sphinx, at least version 1.
+
+## Building the documentation
+Run _make html_ while CWD is `docs`. Open `.build/html/index.html` in a browser.
