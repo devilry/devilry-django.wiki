@@ -19,3 +19,4 @@ The administration interface is our _most_ complex and _least_ prioritized inter
 
 * [[Getting started (for new developers)]]
 * [[Editing the devilry website]]
+* [[How to write developer documentation]]
