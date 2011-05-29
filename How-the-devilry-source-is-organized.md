@@ -9,7 +9,7 @@ Each subdirectory is a Django project, which configures the devilry applications
 **TODO:** Make a simple example project and write about it here.
 
 ## devilry/static/
-Static files required by Devilry, such as JavaScript, CSS and images. These files are usually served using a webserver, such as apache or lighttpd, however during development, the far less efficient django webserver is used.
+Static files required by Devilry, such as JavaScript, CSS and images. These files are usually served using a webserver, such as apache or lighttpd, however during development, the far less efficient django webserver is used. The _static_-directory is organized as follows:
 
     devilry/static/
         apps/
