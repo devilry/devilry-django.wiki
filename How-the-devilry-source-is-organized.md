@@ -13,9 +13,9 @@ Static files required by Devilry, such as JavaScript, CSS and images. These file
 
     devilry/static/
         apps/
-            // Static files organized by app
+            // Static files organized with one directory per app
         extjs_classes/devilry/
-            // ExtJS classes organized by app
+            // ExtJS classes organized with one directory per app
         jslibs/
             // The javascripts libraries we are using
         superadminmedia/
