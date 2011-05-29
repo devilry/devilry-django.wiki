@@ -21,3 +21,4 @@ The administration interface is our _most_ complex and _least_ prioritized inter
 * [[Editing the devilry website]]
 * [[How to write API documentation]]
 * [[How to contribute code to Devilry]]
+* [[How the devilry source is organized]]
