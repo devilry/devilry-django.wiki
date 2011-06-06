@@ -27,6 +27,3 @@ You will need a newer version of Sphinx, at least version 1.
 ## Building the documentation
 Run _make html_ while CWD is `docs`. Open `.build/html/index.html` in a browser.
 
-In your shell configfile (.bashrc, .zshrc etc) you will need:
-<pre>export DJANGO_SETTINGS_MODULE=devilry.projects.dev.settings</pre>
-
