@@ -10,3 +10,6 @@
   * [Read the devilry API docs](http://devilry.github.com/devilry-django/dev/)
   * Devilry is a set of Django applications, so all you really need is the [Django docs](https://docs.djangoproject.com/en/dev/).
   * [[How the devilry source is organized]]
+
+In your shell configfile (.bashrc, .zshrc etc) you will need:
+<pre>export DJANGO_SETTINGS_MODULE=devilry.projects.dev.settings</pre>
