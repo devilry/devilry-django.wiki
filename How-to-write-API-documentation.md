@@ -1,4 +1,4 @@
-Devilry is documented the [Sphinx](http://sphinx.pocoo.org/) documentation generator. You need to learn
+Devilry is documented using the [Sphinx](http://sphinx.pocoo.org/) documentation generator. You need to learn
 how to write _restructured text_ and how to use the Sphinx-specific
 _restructured text_-directives. All of this is documented on the [Sphinx website](http://sphinx.pocoo.org/).
 
