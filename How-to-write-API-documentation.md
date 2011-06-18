@@ -12,7 +12,7 @@ module is:
 * [Cross-references](http://sphinx.pocoo.org/markup/inline.html)
 
 You can find lots of examples in the [devilry sourcecode](https://github.com/devilry/devilry-django).
-`docs/core.models.rst`, which documents [devilry.core.models](http://github.com/devilry/devilry-django/blob/master/devilry/core/models.py), is a good example.
+`docs/core.models.rst`, which documents [devilry.core.models](https://github.com/devilry/devilry-django/blob/master/devilry/apps/core/models.py), is a good example.
 
 ## Guidelines
 We prefer a howto/examples in addition to API-docs (see `docs/grade-plugins.rst` for an example.)
