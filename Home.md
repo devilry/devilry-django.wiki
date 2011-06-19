@@ -17,8 +17,14 @@ The administration interface is our _most_ complex and _least_ prioritized inter
 
 # Developer documentation
 
+## Getting started
 * [[Getting started (for new developers)]]
-* [[Editing the devilry website]]
 * [[How to write API documentation]]
 * [[How to contribute code to Devilry]]
 * [[How the devilry source is organized]]
+
+## Web tech (HTML,CSS,JavaScript,...)
+* [[ExtJS tips and tricks]]
+
+## Website
+* [[Editing the devilry website]]
