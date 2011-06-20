@@ -1,5 +1,6 @@
 * [Learn Python](http://docs.python.org/tutorial/index.html)
 * [Learn Django](https://docs.djangoproject.com/en/dev/intro/tutorial01/)
+You can skip the parts about Djangos admin site, since it's not used in Devilry
 * Learn web standards (HTML, CSS, JavaScript):
   * [w3schools](http://w3schools.com/) has many good tutorials and references.
   * [W3C](http://www.w3.org/) is the community that develops standards for the web.
