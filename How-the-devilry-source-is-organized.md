@@ -9,9 +9,6 @@ General python modules that does not belong naturally within an app.
 ## devilry/projects/
 Each subdirectory is a Django project, which configures the devilry applications into a usable Devilry instance. Some projects may contain many files, however the only required files are `settings.py`, `manage.py` and `urls.py`.
 
-## devilry/_(other dirs not explicitly mentioned here)_
-The devilry directory is our python module. Here we add everything that is not a django application. See the respective __init__.py (or ``pydoc devilry.(modulename)``) of each submodule for their details.
-
 ## devilry/static/
 Static files required by Devilry, such as JavaScript, CSS and images. These files are usually served using a webserver, such as apache or lighttpd, however during development, the far less efficient django webserver is used. The _static_-directory is organized as follows:
 
@@ -24,3 +21,8 @@ Static files required by Devilry, such as JavaScript, CSS and images. These file
             // The javascripts libraries we are using
         superadminmedia/
             // Media for the django admin interface
+
+
+
+## devilry/_(other dirs not explicitly mentioned here)_
+The devilry directory is our python module. Here we add everything that is not a django application. See the respective __init__.py (or ``pydoc devilry.(modulename)``) of each submodule for their details.
