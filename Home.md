@@ -22,6 +22,7 @@ The administration interface is our _most_ complex and _least_ prioritized inter
 * [[How to write API documentation]]
 * [[How to contribute code to Devilry]]
 * [[How the devilry source is organized]]
+* [[Installing git, python and django locally at IFI]]
 
 ## Web tech (HTML,CSS,JavaScript,...)
 * [[ExtJS tips and tricks]]
