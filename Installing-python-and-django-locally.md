@@ -4,8 +4,10 @@ The guide assumes the install path is ${HOME}. This will create bin and lib dire
 
 Put this in .bashrc
 
-    export PATH=${HOME}/bin:$PATH # Important that this new bin-directory is set first
-    export DJANGO_SETTINGS_MODULE=devilry.projects.dev.settings # devilry spesific variable
+    # Important that this new bin-directory is set first
+    export PATH=${HOME}/bin:$PATH 
+    # devilry spesific variable
+    export DJANGO_SETTINGS_MODULE=devilry.projects.dev.settings 
 
 ## Setting up Python 2.7.2
 99% of Devilry works on Python 2.5.x (which is the version installed globally at IFI), but the last bit only works from 2.7.2.
