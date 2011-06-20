@@ -6,4 +6,4 @@
 
 # Tips
 
-* Run ``git clean -fdx`` to clean all files not tracked by GIT. Use ``git clean -ndx`` for a dry-run (nothing is removed). This is very useful after moving code around, since we ignore ``.pyc``-files, and they get left behind when moving files (causing issues when they are loaded instead of the .py which is at another location).
+* Run ``git clean -fdx`` to clean all files not tracked by GIT. Use ``git clean -ndx`` for a dry-run (nothing is removed). This is very useful after moving code around, since we ignore ``.pyc``-files, and they get left behind when moving files (causing issues when they are loaded instead of the ``.py``-file which is at another location).
