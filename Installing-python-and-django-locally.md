@@ -31,7 +31,7 @@ Test it!
     $ wget http://www.djangoproject.com/download/1.3/tarball/
     $ tar zxvf Django-1.3.tar.gz
     $ cd Django-1.3
-    $ cp -a django ${HOME}/lib/python2.7/site-packages/
+    $ python setup.py install  
 
 Now django should be accessible for python. Test it!
     
@@ -47,3 +47,13 @@ Lastly, make a symlink to django-admin.py so you don't have to specify the full 
 
     $ cd ${HOME}/bin
     $ ln -s ${HOME}/lib/python2.7/site-packages/django/bin/django-admin.py django-admin.py
+
+## Setting up Docutils
+
+Docutils is needed to run the tests in Devilry.
+
+    $ cd /tmp
+    $ wget http://pypi.python.org/packages/source/d/docutils/docutils-0.7.tar.gz#md5=9aec716baf15d06b5aa57cf8d5591c15
+    $ tar zxvf docutils-0.7.tar.gz
+    $ cd docutils-0.7
+    $ python setup.py install
