@@ -20,7 +20,6 @@ The administration interface is our _most_ complex and _least_ prioritized inter
 ## Getting started
 * [[Getting started (for new developers)]]
 * [[GIT help]]
-* [[GIT commit message conventions]]
 * [[How to write API documentation]]
 * [[How to contribute code to Devilry]]
 * [[How the devilry source is organized]]
