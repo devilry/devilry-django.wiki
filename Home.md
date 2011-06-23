@@ -28,6 +28,7 @@ The administration interface is our _most_ complex and _least_ prioritized inter
 ## Web tech (HTML,CSS,JavaScript,...)
 * [[ExtJS tips and tricks]]
 * [[REST]]
+* [[Essential browser plugins]]
 
 ## Website
 * [[Editing the devilry website]]
