@@ -8,6 +8,7 @@ Firebug lets you edit, debug, and monitor CSS, HTML, and JavaScript live in any 
 
 * [Python search](https://chrome.google.com/webstore/detail/eoonlmlffmpfafcjmkenefnikdhnkgmk). Search the python API
 * [Simple REST client](https://chrome.google.com/webstore/detail/fhjcajmcbmldlhcimfajhfbgofnpcjmb). Do custom REST request in the browser.
+* [Textarea Code Formatter](https://chrome.google.com/webstore/detail/dgkbnngeehclnibbdblaimapibmmcdal#). Perfect for editing text in texareas (such as this wiki). It can be customized to insert spaces instead of tab when the tab-key is pressed.
 
 ### Chrome APPS
 
