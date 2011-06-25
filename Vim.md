@@ -1,8 +1,8 @@
-
 # Essential settings
 
 You should have these settings in your ``~/.vim/ftplugin/python.vim``:
-** TODO **
+
+**TODO**
 
 # Plugins
 
