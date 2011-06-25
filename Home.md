@@ -33,3 +33,8 @@ The administration interface is our _most_ complex and _least_ prioritized inter
 
 ## Website
 * [[Editing the devilry website]]
+
+## Editor tips
+_Tips on setting up your editor for Devilry/Django/Python development._
+
+* [[Vim]]
