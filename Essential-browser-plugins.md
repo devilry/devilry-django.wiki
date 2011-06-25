@@ -1,10 +1,10 @@
-# Firebug
+## Firebug
 Firebug lets you edit, debug, and monitor CSS, HTML, and JavaScript live in any web page.
 
 * [Firebug for Google Chrome](https://chrome.google.com/webstore/detail/bmagokdooijbeehmkpknfglimnifench)
 * [Firebug for Mozilla Firefox](https://addons.mozilla.org/en-US/firefox/addon/firebug/)
 
-# Google Chrome specific
+## Google Chrome specific
 
 * [Python search](https://chrome.google.com/webstore/detail/eoonlmlffmpfafcjmkenefnikdhnkgmk). Search the python API
 * [Simple REST client](https://chrome.google.com/webstore/detail/fhjcajmcbmldlhcimfajhfbgofnpcjmb). Do custom REST request in the browser.
