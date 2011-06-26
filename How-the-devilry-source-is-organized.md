@@ -3,6 +3,9 @@ The devilry source code lives in the `devilry/` directory.
 ## devilry/apps/
 All python code for Devilry except for client side code. Devilry is organized as a set of Django applications, and each subdirectory is such an application.
 
+### devilry/apps/core/
+The devilry core data model. Currently maintained by [bendikro](https://github.com/bendikro).
+
 ## devilry/utils/
 General python modules that does not belong naturally within an app.
 
