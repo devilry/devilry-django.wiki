@@ -12,7 +12,10 @@ The devilry core data model. Currently maintained by [Bendik R. Opstad](https://
 General python modules that does not belong naturally within an app.
 
 ## devilry/simplified/
-The simplified API. **TODO**: More info about this API when it is more stable. Currently maintained and developed by [Tor Ivar Johansen](https://github.com/tworide) and [Espen A. Kristiansen](https://github.com/espenak).
+The simplified API (issue #90). **TODO**: More info about this API when it is more stable. Currently maintained and developed by [Espen A. Kristiansen](https://github.com/espenak).
+
+## devilry/restful/
+The RESTful API. **TODO**: More info about this API when it is more stable. Currently maintained and developed by [Tor Ivar Johansen](https://github.com/tworide) and [Espen A. Kristiansen](https://github.com/espenak).
 
 ## devilry/projects/
 Each subdirectory is a Django project, which configures the devilry applications into a usable Devilry instance. Some projects may contain many files, however the only required files are `settings.py`, `manage.py` and `urls.py`.
