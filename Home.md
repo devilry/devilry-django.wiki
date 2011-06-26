@@ -36,8 +36,7 @@ The administration interface is our _most_ complex and _least_ prioritized inter
 
 ## Editor tips
 _Tips on setting up your editor for Devilry/Django/Python development._
+* [[Vim]]
 
 ## The devilry developers
 [Espen A. Kristiansen](https://github.com/espenak), [Tor Ivar Johansen](https://github.com/tworide), [Bendik Rønning Opstad](https://github.com/bendikro), [Rebekka Mørken](https://github.com/rebekkjm), [Cristian Tryti](https://github.com/klfd4), [Vegard Angell](https://github.com/vegarang).
-
-* [[Vim]]
