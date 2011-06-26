@@ -32,4 +32,9 @@ If changes are made to multiple files, try to keep the commits within the same t
     assignments he/she is assigned.
 
     Added tests for the new class
+
+
+## Specific tasks
+
+* [Undo git pull](http://stackoverflow.com/questions/1223354/undo-git-pull-how-to-bring-repos-to-old-state)
     
