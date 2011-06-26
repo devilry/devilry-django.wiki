@@ -6,7 +6,7 @@ All python code for Devilry except for client side code. Devilry is organized as
 Each application should not depend on other applications except _core_ (see below), however if depending on another application is natural, this should be documented in the module api docs (``in devily/apps/[appname]/__init__.py``). Note that this restriction is currently breached without documentation is several devilry apps, however new apps should try to be standalone, or at least document dependencies.
 
 ### devilry/apps/core/
-The devilry core data model. Currently maintained by [bendikro](https://github.com/bendikro).
+The devilry core data model. Currently maintained by [Bendik R. Opstad](https://github.com/bendikro).
 
 ## devilry/utils/
 General python modules that does not belong naturally within an app.
@@ -22,13 +22,15 @@ Static files required by Devilry, such as JavaScript, CSS and images. These file
 
     devilry/static/
         apps/
+            // DEPRECATED: See note below
             // Static files organized with one directory per app
         extjs_classes/devilry/
-        
+            // DEPRECATED: See note below
             // ExtJS classes organized with one directory per app
         jslibs/
             // The javascripts libraries we are using
         superadminmedia/
+            // DEPRECATED: We will soon remove the django admin interface from devilry.
             // Media for the django admin interface
 
 **NOTE**: We are currently moving to the [new static files serving mechanism](https://docs.djangoproject.com/en/dev/howto/static-files/), where static files are organized in each app (just like templates). New apps should organize their static files in their _static_-directory (``devilry/apps/[appname]/static/[appname]/``). Only globally available static files, such as javascript libs, should be in ``devilry/static/``.
