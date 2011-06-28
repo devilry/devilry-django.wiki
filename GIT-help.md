@@ -17,12 +17,18 @@ To make it easy to view the history log, format your commit messages according t
 
     (long description)
 
-An example message for changes made to apps/examiner/simplified.py could look like this:
+An example message for changes made to apps/examiner/simplified.py could look like this for _Python modules_:
 
     apps.examiner.simplified: Added a Subject class
 
     Added a Subject class that examiners can use to fetch information 
     about all the subjects he/she is an examiner for.
+    
+And like this for docs (in the ``docs/`` directory):
+
+    docs: devilry.examiner.simplified: Documented the API
+    
+    Added usage examples and API documentation for all simplified classes.
 
 If changes are made to multiple files, try to keep the commits within the same topic, and use that topic in place of the file-name. Say you made changes to simplified.py and added tests for them in the same commit. The message could look like this:
 
