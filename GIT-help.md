@@ -19,14 +19,14 @@ To make it easy to view the history log, format your commit messages according t
 
 An example message for changes made to apps/examiner/simplified.py could look like this:
 
-    apps: examiner: simplified.py: Added a Subject class
+    apps.examiner.simplified: Added a Subject class
 
     Added a Subject class that examiners can use to fetch information 
     about all the subjects he/she is an examiner for.
 
 If changes are made to multiple files, try to keep the commits within the same topic, and use that topic in place of the file-name. Say you made changes to simplified.py and added tests for them in the same commit. The message could look like this:
 
-    apps: examiner: simplified: Added an Assignment class and tests for it
+    apps.examiner.simplified: Added an Assignment class and tests for it
 
     Created an Assignment class so examiners can fetch information about the 
     assignments he/she is assigned.
