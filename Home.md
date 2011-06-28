@@ -42,4 +42,4 @@ _Tips on setting up your editor for Devilry/Django/Python development._
 ## The devilry developers
 The following people have contributed heavily to the development of Devilry:
 
-[Espen A. Kristiansen](https://github.com/espenak), [Tor Ivar Johansen](https://github.com/tworide), [Bendik Rønning Opstad](https://github.com/bendikro), [Morten Olav Hansen](https://github.com/mortenoh), [Rebekka Mørken](https://github.com/rebekkjm), [Christian Tryti](https://github.com/klfd4), [Vegard Angell](https://github.com/vegarang), [Fredrik Valdemanis](https://github.com/fredva).
+[Espen A. Kristiansen](https://github.com/espenak), [Tor Ivar Johansen](https://github.com/tworide), [Bendik Rønning Opstad](https://github.com/bendikro), [Morten Olav Hansen](https://github.com/mortenoh), [Rebekka Mørken](https://github.com/rebekkjm), [Christian Tryti](https://github.com/klfd4), [Vegard Angell](https://github.com/vegarang), [Fredrik Valdmanis](https://github.com/fredva).
