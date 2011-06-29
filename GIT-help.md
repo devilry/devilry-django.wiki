@@ -43,4 +43,5 @@ If changes are made to multiple files, try to keep the commits within the same t
 ## Specific tasks
 
 * [Undo git pull](http://stackoverflow.com/questions/1223354/undo-git-pull-how-to-bring-repos-to-old-state)
+* [Keep either file in merge conflicts](http://gitready.com/advanced/2009/02/25/keep-either-file-in-merge-conflicts.html)
     
