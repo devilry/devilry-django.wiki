@@ -4,6 +4,7 @@
     * Testing. https://docs.djangoproject.com/en/1.3/topics/testing/
     * Forms. Read the [Form overview](https://docs.djangoproject.com/en/1.3/topics/forms/) and [Forms for models](https://docs.djangoproject.com/en/1.3/topics/forms/modelforms/).
 * Learn about RESTful web (TODO: links and how to integrate with Django).
+    *  Read http://tomayko.com/writings/rest-to-my-wife
 * Learn web standards (HTML, CSS, JavaScript):
   * [w3schools](http://w3schools.com/) has many good tutorials and references.
   * [W3C](http://www.w3.org/) is the community that develops standards for the web.
