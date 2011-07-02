@@ -20,5 +20,11 @@ The RESTful API (see issue [93](https://github.com/devilry/devilry-django/issues
 ## devilry/projects/
 Each subdirectory is a Django project, which configures the devilry applications into a usable Devilry instance. Some projects may contain many files, however the only required files are `settings.py`, `manage.py` and `urls.py`.
 
+### devilry/projects/dev/
+The main development project. This directory is allowed to become somewhat cluttered by unused apps and experimental settings. Developer only apps (such as tutorials), should be placed in ``devilry/projects/dev/apps/``.
+
 ## devilry/_(other dirs not explicitly mentioned here)_
 The devilry directory is our python module. Here we add everything that is not a django application. See the respective ``__init__.py`` (or ``pydoc devilry.(modulename)``) of each submodule for their details.
+
+## Experiments with new technologies
+Should go in the [devilry-sandbox repository](https://github.com/devilry/devilry-sandbox).
