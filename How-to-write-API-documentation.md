@@ -10,6 +10,7 @@ module is:
 * [Include documentation from docstrings](http://sphinx.pocoo.org/ext/autodoc.html)
 * [Notes, warnings, seealso ...] (http://sphinx.pocoo.org/markup/para.html)
 * [Cross-references](http://sphinx.pocoo.org/markup/inline.html)
+* [Showing code examples](http://sphinx.pocoo.org/markup/code.html)
 
 You can find lots of examples in the [devilry sourcecode](https://github.com/devilry/devilry-django).
 `docs/core.models.rst`, which documents [devilry.apps.core.models](https://github.com/devilry/devilry-django/blob/master/devilry/apps/core/models.py), is a good example.
