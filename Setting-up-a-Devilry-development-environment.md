@@ -17,6 +17,15 @@ Download and install Django 1.3. See [Django's install guide](https://docs.djang
 Add your Django installatino to the ``PYTHONPATH``:
 `export PYTHONPATH=$PYTHONPATH:/path/to/django-1.3`
 
+Verify with the python shell:
+
+    $ python
+    Python 2.7.1 ....
+    ................
+    Type "help", "copyright", "credits" or "license" for more information.
+    >>> import django
+    >>>
+
 ### Add Devilry to the PYTHONPATH
 Add ``devilry-django`` directory to the ``PYTHONPATH``:
 `export PYTHONPATH=$PYTHONPATH:$HOME/devilry/devilry-django`
