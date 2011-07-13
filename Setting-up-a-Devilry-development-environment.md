@@ -1,3 +1,12 @@
+1. Download and install Django 1.3. See [Django's install guide](https://docs.djangoproject.com/en/1.3/intro/install/).
+2. Download the devilry source code using git, like so:
+`git clone https://github.com/devilry/devilry-django.git`
+
+3. Set 
+`PYTHONPATH=$PYTHONPATH:$HOME/devilry/devilry-django`
+
+4. 
+
 TODO: Explain how to:
 
 1. download Django 1.3 and put it on PATH and PYTHONPATH
