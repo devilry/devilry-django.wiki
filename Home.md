@@ -29,7 +29,7 @@ The administration interface is our _most_ complex and _least_ prioritized inter
 ## RESTful client libraries
 
 * The official Python library is in ``devilryclient/restfulclient/`` in the devilry source code.
-* [[Custom RESTful client library TIPS]] -- if you want to create your own client library.
+* [[Custom RESTful client library tips]] -- if you want to create your own client library.
 * [Documentation for the RESTful API](http://devilry.org/devilry-django/dev/).
 * _Please add your own client libraries here_
 
