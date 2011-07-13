@@ -17,11 +17,8 @@ Download and install Django 1.3. See [Django's install guide](https://docs.djang
 Add ``devilry-django`` directory to the ``PYTHONPATH``:
 `export PYTHONPATH=$PYTHONPATH:$HOME/devilry/devilry-django`
 
-### Add devilryadmin.py to PATH
-Add devilryadmin.py to the PATH, like so:
-`export PATH=$HOME/devilry/devilry-django/devilry/devilryadmin:$PATH`
-
-Alternatively, create a symlink like this ``ln -s $HOME/devilry/devilry-django/devilry/devilryadmin ~/bin/`` where `~/bin` must be a directory on the PATH.
+### Symlink to devilryadmin.py
+Create a symlink to devilryadmin.py like this ``ln -s $HOME/devilry/devilry-django/devilry/devilryadmin ~/bin/`` where `~/bin` must be a directory on the PATH.
 
 ### Set up DJANGO_SETTINGS_MODULE
 ``export DJANGO_SETTINGS_MODULE=devilry.projects.dev.settings``
