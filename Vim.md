@@ -1,4 +1,6 @@
-# Essential settings
+# Vim
+
+Essential settings
 
 You should have these settings in your ``~/.vim/ftplugin/python.vim``:
 
