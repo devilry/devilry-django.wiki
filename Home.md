@@ -27,7 +27,7 @@ The administration interface is our _most_ complex and _least_ prioritized inter
 * [[Installing python and django locally]]
 
 
-## RESTful client libraries
+## RESTful web service client API and libraries
 
 * [[RESTful web service API - community docs]]
 * [Official documentation for the RESTful API](http://devilry.org/devilry-django/dev/).
