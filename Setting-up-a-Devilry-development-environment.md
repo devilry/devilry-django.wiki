@@ -1,6 +1,7 @@
-1. Download and install Django 1.3. See [Django's install guide](https://docs.djangoproject.com/en/1.3/intro/install/).
+1. Download and install Django 1.3. See [Django's install guide](https://docs.djangoproject.com/en/1.3/intro/install/) for instructions.
 2. Download the devilry source code using git, like so:
 `git clone https://github.com/devilry/devilry-django.git`
+(You need to have [git](http://git-scm.com/download) installed)
 
 3. Set 
 `PYTHONPATH=$PYTHONPATH:$HOME/devilry/devilry-django`
@@ -12,12 +13,12 @@
 ``source ~/code/devilry-django/devilry/devilryadmin/devilryadmin_bashcompletion``
 
 6. Use devilryadmin.py to create an empty database by running
-`devilryadmin.py init_exampledb`
-
+`devilryadmin.py init_exampledb`.
 Load the superuser grandma:
 `devilryadmin.py load_grandmauser`
 
-7.
+7. From `devilry-django/devilry/projects/dev`, start the test server:
+`python manage.py runserver` 
 
 
 TODO: Explain how to:
