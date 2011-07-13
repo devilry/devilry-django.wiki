@@ -26,6 +26,11 @@ The administration interface is our _most_ complex and _least_ prioritized inter
 * [[Installing python and django locally]]
 
 
+## RESTful client libraries
+
+* The official Python library is in ``devilryclient/restfulclient/`` in the master repository.
+* _Please add your own client libraries here_
+
 ## Web tech (HTML,CSS,JavaScript,...)
 * [[ExtJS tips and tricks]]
 * [[REST]]
