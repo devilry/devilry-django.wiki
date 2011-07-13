@@ -1,5 +1,5 @@
 * [[Custom RESTful client library tips]] -- if you want to create your own client library.
-* [Documentation for the RESTful API](http://devilry.org/devilry-django/dev/).
+* [Official API documentation for the RESTful API](http://devilry.org/devilry-django/dev/).
 
 
 ## Client libraries
