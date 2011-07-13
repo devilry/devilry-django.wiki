@@ -1,12 +1,13 @@
 ## Download the necessary software
 
+You will need to have Python 2.7 and [git](http://git-scm.com/download) installed.
+
 ### Django
 Download and install Django 1.3. See [Django's install guide](https://docs.djangoproject.com/en/1.3/intro/install/) for instructions.
 
 ### Devilry
  Download the devilry source code using git, like so:
 `git clone git://github.com/devilry/devilry-django.git`
-(You need to have [git](http://git-scm.com/download) installed)
 
 **For convenience, we expect the git command was executed in ``~/devilry`` so you should now have a directory ``~/devilry/devilry-django/``**
 
