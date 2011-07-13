@@ -1,4 +1,5 @@
-TODO: How to:
+TODO: Explain how to:
+
 1. download the devilry source code (using git)
 2. set the correct environment variables (PYTHONPATH)
 3. add devilryadmin.py to PATH (symlink)
