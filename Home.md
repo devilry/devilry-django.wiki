@@ -28,10 +28,9 @@ The administration interface is our _most_ complex and _least_ prioritized inter
 
 ## RESTful client libraries
 
-* The official Python library is in [devilryclient/restfulclient/](https://github.com/devilry/devilry-django/tree/master/devilryclient/restfulclient) in the devilry source code.
-* [[Custom RESTful client library tips]] -- if you want to create your own client library.
+* [[RESTful web service API - community docs]]
 * [Documentation for the RESTful API](http://devilry.org/devilry-django/dev/).
-* _Please add your own client libraries here_
+
 
 ## Web tech (HTML,CSS,JavaScript,...)
 * [[ExtJS tips and tricks]]
