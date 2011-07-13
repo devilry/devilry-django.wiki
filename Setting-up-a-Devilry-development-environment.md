@@ -22,6 +22,9 @@ Add devilryadmin.py to the PATH, like so:
 
 Alternatively, create a symlink like this ``ln -s $HOME/devilry/devilry-django/devilry/devilryadmin ~/bin/`` where `~/bin` must be a directory on the PATH.
 
+### Set up DJANGO_SETTINGS_MODULE
+``export DJANGO_SETTINGS_MODULE=devilry.projects.dev.settings``
+
 ### Add devilryadmin bash completion
 ``source ~/devilry/devilry-django/devilry/devilryadmin/devilryadmin_bashcompletion``
 
