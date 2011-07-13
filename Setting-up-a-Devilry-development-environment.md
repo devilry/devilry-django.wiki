@@ -8,7 +8,7 @@ Download and install Django 1.3. See [Django's install guide](https://docs.djang
 `git clone git://github.com/devilry/devilry-django.git`
 (You need to have [git](http://git-scm.com/download) installed)
 
-**For convenience, we expect the git command was executed in ``~/devilry`` so you should now have a directory ``~/devilry/devilry-django/``
+**For convenience, we expect the git command was executed in ``~/devilry`` so you should now have a directory ``~/devilry/devilry-django/``**
 
 ## Set up environment variables
 
