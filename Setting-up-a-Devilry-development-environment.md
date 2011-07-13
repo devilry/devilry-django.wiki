@@ -41,10 +41,15 @@ Create a symlink to devilryadmin.py like this ``ln -s $HOME/devilry/devilry-djan
 
 ## Ready to test devilry 
 ### Create database
-Use devilryadmin.py to create an empty database by running `devilryadmin.py init_exampledb`.
+Use devilryadmin.py to create an empty database and add the superuser *grandma* by running:
 
-Load the superuser grandma: `devilryadmin.py load_grandmauser`
+    devilryadmin.py init_exampledb
+    devilryadmin.py load_grandmauser
+
+The *grandma* user has ``test`` as password. Repeat the two steps above to reset the database. Run ``devilryadmin.py`` without any arguments to see all developer and admin commands available (such as commands for creating huge sets of example data).
 
 ### Start the server
 From `~/devilry/devilry-django/devilry/projects/dev`, start the test server:
 `python manage.py runserver`
+
+Visit http://localhost:8000/administrator/ to see that everything is working (NOTE: the UI is currently very unstable).
