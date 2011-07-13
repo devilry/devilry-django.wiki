@@ -5,7 +5,20 @@
 3. Set 
 `PYTHONPATH=$PYTHONPATH:$HOME/devilry/devilry-django`
 
-4. 
+4. Add devilryadmin.py to PATH, like so:
+`PATH=/Users/rebekka/devilry/devilry-django/devilry/devilryadmin/devilryadmin.py:$PATH`
+
+5. Add devilryadmin bash completion: 
+``source ~/code/devilry-django/devilry/devilryadmin/devilryadmin_bashcompletion``
+
+6. Use devilryadmin.py to create an empty database by running
+`devilryadmin.py init_exampledb`
+
+Load the superuser grandma:
+`devilryadmin.py load_grandmauser`
+
+7.
+
 
 TODO: Explain how to:
 
