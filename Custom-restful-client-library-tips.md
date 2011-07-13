@@ -1,1 +1,1 @@
-TODO
+The _by far_ easiest method of testing you own RESTful client library is by downloading the Devilry source code, and develop using our development environment.
