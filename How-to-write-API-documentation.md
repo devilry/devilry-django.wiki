@@ -11,7 +11,7 @@ module is:
 * [Notes, warnings, seealso ...] (http://sphinx.pocoo.org/markup/para.html)
 * [Cross-references](http://sphinx.pocoo.org/markup/inline.html)
 * [Showing code examples](http://sphinx.pocoo.org/markup/code.html)
-* [How to cross link Python code](http://sphinx.pocoo.org/domains.html#the-python-domain). Note that the :py domain is default, so you can use _:class:`SomeClass`_ instead of _:py:class:`SomeClass`_.
+* [How to cross link Python code](http://sphinx.pocoo.org/domains.html#the-python-domain). Note that the :py domain is default, so you do not have to prefix with ``:py``.
 
 You can find lots of examples in the [devilry sourcecode](https://github.com/devilry/devilry-django).
 `docs/core.models.rst`, which documents [devilry.apps.core.models](https://github.com/devilry/devilry-django/blob/master/devilry/apps/core/models.py), is a good example.
