@@ -25,13 +25,13 @@ be added to both _toctree_ and the overview in `index.rst`.
 
 ## Required software
 
-* For *Python* docs: You will need a newer version of [Sphinx](http://sphinx.pocoo.org/), at least version 1. Install with:
+For *Python* docs: You will need a newer version of [Sphinx](http://sphinx.pocoo.org/), at least version 1. Install with:
 
-        $ [sudo] easy_install -U Sphinx
+    $ [sudo] easy_install -U Sphinx
     
-* For *JavaScript* docs: You will need the latest version of [JSDuck](https://github.com/nene/jsduck). Install with:
+For *JavaScript* docs: You will need the latest version of [JSDuck](https://github.com/nene/jsduck). Install with:
 
-        $ [sudo] gem install --pre jsduck
+    $ [sudo] gem install --pre jsduck
 
 ## Building the documentation
 
