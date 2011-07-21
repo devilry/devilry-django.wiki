@@ -38,13 +38,13 @@ For *JavaScript* docs: You will need the latest version of [JSDuck](https://gith
 ### Python
 Run:
 
-    devilryadmin.py docs --openbrowser
+    $ devilryadmin.py docs --openbrowser
 
 to build the Python API docs and open the result in your default browser. Run devilryadmin.py without any arguments to see more docs commands.
 
 ### JavaScript
 Run:
 
-    devilryadmin.py docs_js --openbrowser
+    $ devilryadmin.py docs_js --openbrowser
 
 to build the JavaScript API docs and open the result in your default browser.
