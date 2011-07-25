@@ -53,3 +53,11 @@ From `~/devilry/devilry-django/devilry/projects/dev`, start the test server:
 `python manage.py runserver`
 
 Visit http://localhost:8000/administrator/ to see that everything is working (NOTE: the UI is currently very unstable).
+
+### Generate an example database
+
+Use:
+
+    devilryadmin.py simplifiedtestdb
+    
+to create an exampledatabase with 4 subjects and multiple assignments. Run with ``--help`` for more details.
