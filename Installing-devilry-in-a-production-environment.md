@@ -1,0 +1,22 @@
+## Copy the example configs
+
+     ~$ cp -r example-productionenv productionenv
+     ~$ cd productionenv
+
+## Bootstrap buildout
+
+     ~$ python ../bootstrap.py
+
+## Get dependencies
+
+Download all dependencies into subdirectories of the current directory. This may take a while. Run with -v to see the progress:
+
+     ~$ bin/buildout
+
+## Check that everything works
+
+Run a test server with a in-memory database using:
+
+     ~$ bin/django_production.py testserver ../devilry/devilryadmin/fixtures/grandma.json
+
+Visit http://localhost:8000 in a browser. Log in as user:_grandma_ password:_test_. If you need to try the testserver from another machine, add ``--addrport 0.0.0.0:8000`` to the command above.
