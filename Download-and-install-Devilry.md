@@ -1,4 +1,3 @@
-
 # Download
 
 Currently we only provide devilry through our git reposity on GitHub. For production environments, we recommend that you checkout devilry to ``/var/devilry``. We use ``/var/devilry`` in this guide, and our example configuration uses ``/var/devilry``. To download devilry into ``/var/devilry``, run:
@@ -35,3 +34,15 @@ Run a test server with a in-memory database using:
      ~$ bin/django_production.py testserver ../devilry/devilryadmin/fixtures/grandma.json
 
 Visit http://localhost:8000 in a browser. Log in as user:_grandma_ password:_test_. If you need to try the testserver from another machine, add ``--addrport 0.0.0.0:8000`` to the command above.
+
+## Static files
+
+Devilry is a collection of small application, each with their own static files. In a production environment, you want to serve these files from a single directory tree. Run:
+
+    ~$ bin/django_production.py collectstatic
+    
+to gather all static files in the _devilry-static-files_ directory.
+
+## Host devilry using a webserver
+
+Devilry should be 
