@@ -47,5 +47,5 @@ to gather all static files in the _devilry-static-files_ directory.
 
 Devilry uses Django. Django applications can be deployed on webservers that support _wsgi_, _scgi_, _fastcgi_ or _ajp_:
 
-    - [[Set up Devilry with Apache mod_wsgi]]
-    - See the [Django deployment docs](https://docs.djangoproject.com/en/1.3/howto/deployment/) for other options.
+- [[Set up Devilry with Apache mod_wsgi]]
+- ... or see the [Django deployment docs](https://docs.djangoproject.com/en/1.3/howto/deployment/) for other options.
