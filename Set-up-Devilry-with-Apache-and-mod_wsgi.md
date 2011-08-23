@@ -14,6 +14,11 @@ and adjust ``/var/devilry/productionenv/server-conf/apache-vhost.conf`` to your 
 
 You must also update your ``/var/devilry/settings/settings.py`` to work with Apache. Enable (uncomment) DEVILRY_MAIN_PAGE, DEVILRY_LOGOUT_URL, LOGIN_URL, DEVILRY_STATIC_URL and DEVILRY_THEME_URL.
 
+## Set up a database
+
+- [[Set up SQLite for production use]]
+- [[Set up PostgreSQL for production use]]
+
 ## Disable DEBUG mode
 
 When everything is working, you should disable the ``DEBUG`` setting in ``/var/devilry/settings/settings.py``. by changing it to:
