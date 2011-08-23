@@ -4,8 +4,21 @@ This guide assumes you have followed the [[Download and install Devilry]] guide.
 
 ## Setup apache
 
+If you installed in ``/var/dev`` as the install guide recommends, you can just add the following line to you apache config:
 
+    Include /var/devilry/productionenv/server-conf/apache-vhost.conf
+
+and adjust ``/var/devilry/productionenv/server-conf/apache-vhost.conf`` to your environment.
 
 ## Update your settings to work with Apache
 
-Update ``settings/``
+You must also update your ``/var/devilry/settings/settings.py`` to work with Apache.
+
+
+## Disable DEBUG mode
+
+When everything is working, you should disable the ``DEBUG`` setting in ``/var/devilry/settings/settings.py``. by changing it to:
+
+```python
+    DEBUG = False
+```
