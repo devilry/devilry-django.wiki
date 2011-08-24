@@ -31,7 +31,7 @@ If you wish to use another version of python than the default one to run Devilry
 
 ## Get dependencies
 
-The default buildout.cfg depends on PostgreSQL. To remove this dependency, add a # to the beginning of the line "eggs += psycopg2" or remove the line completely. On Ubuntu you'll need to install the package libpq-dev and postgresql-8.4 for PostgreSQL.
+The default buildout.cfg depends on PostgreSQL. To remove this dependency, add a # to the beginning of the line "eggs += psycopg2" or remove the line completely. If you will use PostgreSQL you'll need the following packages on Ubuntu: libpq-dev, PostgreSQL (e.g. postgresql-8.4) and python2.6-dev.
 
 Download all dependencies into subdirectories of the current directory. This may take a while. Run with -v to see the progress:
 
