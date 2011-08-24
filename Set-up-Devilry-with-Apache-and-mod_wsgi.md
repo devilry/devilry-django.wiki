@@ -12,7 +12,7 @@ and adjust ``/var/devilry/productionenv/server-conf/apache-vhost.conf`` to your 
 
 ## Update your settings to work with Apache
 
-You must also update your ``/var/devilry/settings/settings.py`` to work with Apache. Enable (uncomment) DEVILRY_MAIN_PAGE, DEVILRY_LOGOUT_URL, LOGIN_URL, DEVILRY_STATIC_URL and DEVILRY_THEME_URL.
+You must also update your ``/var/devilry/productionenv/settings/settings.py`` to work with Apache. Enable (uncomment) DEVILRY_MAIN_PAGE, DEVILRY_LOGOUT_URL, LOGIN_URL, DEVILRY_STATIC_URL and DEVILRY_THEME_URL.
 
 ## Set up a database
 
