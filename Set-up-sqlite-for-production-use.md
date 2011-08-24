@@ -11,3 +11,7 @@ Make sure your web server user has write access to the database and the director
 
     ~$ chown http /var/devilry/productionenv/ /var/devilry/productionenv/db.sqlite3
     ~$ chmod a+rX /var
+
+## Update settings
+
+Make sure ``DATABASES["default"]`` in ``settings/settings.py`` is configured for SQLite, and that any other database config is commented out or removed. The examples have SQLite enabled by default.
