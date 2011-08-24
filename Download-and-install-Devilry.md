@@ -7,7 +7,7 @@ Currently we only provide devilry through our git reposity on GitHub. For produc
     ~$ cd /var
     ~$ git clone git://github.com/devilry/devilry-django.git devilry
     ~$ cd devilry
-    ~$ git checkout stable
+    ~$ git checkout latest-stable
 
 This will get you the latest _stable_ version of Devilry. To update Devilry, see [[Maintaining devilry in a production environment]]
 
