@@ -1,4 +1,4 @@
-This guide assumes you have followed [[]].
+This guide assumes you have followed [[Setting up a Devilry development environment (using buildout)]].
 
 ## Simple example
 
