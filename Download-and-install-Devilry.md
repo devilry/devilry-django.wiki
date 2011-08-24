@@ -26,6 +26,8 @@ This will get you the latest _stable_ version of Devilry. To update Devilry, see
 ## Bootstrap buildout
 
      ~$ python ../bootstrap.py
+     
+If you wish to use another version of python than the default one to run Devilry, use the executable for that version of python, such as ``/usr/bin/python2.7``, to run the bootstrap script. ``bootstrap.py`` adds files and directories to the current directory.
 
 ## Get dependencies
 
