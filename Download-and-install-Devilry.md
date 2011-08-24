@@ -5,7 +5,7 @@
 Currently we only provide devilry through our git reposity on GitHub. For production environments, we recommend that you checkout devilry to ``/var/devilry``. We use ``/var/devilry`` in this guide, and our example configuration uses ``/var/devilry``. To download devilry into ``/var/devilry``, run:
 
     ~$ cd /var
-    ~$ git clone git://github.com/devilry/devilry-django.git devilry
+    ~$ git clone https://github.com/devilry/devilry-django.git devilry
     ~$ cd devilry
     ~$ git checkout latest-stable
 
