@@ -23,7 +23,7 @@ If you wish to use another version of python than the default one to run Devilry
 
 Run a test server with a in-memory database using:
 
-     ~$ bin/django_production.py testserver ../devilry/devilryadmin/fixtures/grandma.json
+     ~$ bin/django_dev.py testserver ../devilry/devilryadmin/fixtures/grandma.json
 
 Visit http://localhost:8000 in a browser. Log in as user:_grandma_ password:_test_. If you need to try the testserver from another machine, add ``--addrport 0.0.0.0:8000`` to the command above.
 
