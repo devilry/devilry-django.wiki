@@ -31,8 +31,7 @@ Visit http://localhost:8000 in a browser. Log in as user:_grandma_ password:_tes
 
 ``bin/django_dev.py`` is just a wrapper for ``manage.py``. All the wrapped does is to add all the local dependencies to you ``PYTHONPATH``.
 
-## Advantages of buildout
+## Next
 
-- Easy to get started on a new machine. Only a working Python is required. Manages your PYTHONPATH through wrappers in ``bin/``.
-- You can reset ``devenv`` at any time using ``git clean -dfx devenv/``, and re-run bootstrap and buildout to get a clean development environment.
-- You can copy ``devenv`` to set up multiple configurations of devilry with different settings. An example of this is ``example-productionenv/``, which is detailed in [[Download and install Devilry]].
+- [[Create test data using devilryadmin]]
+- [[Advantages of buildout]]
