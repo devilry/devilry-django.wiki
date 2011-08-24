@@ -1,5 +1,9 @@
 **THIS GUIDE IS NOT READY FOR USE**
 
+# Requirements
+
+Devilry requires _python 2.6_, or a later version of _python 2_. Python 3 does not work with devilry at this time.
+
 # Download
 
 Currently we only provide devilry through our git reposity on GitHub. For production environments, we recommend that you checkout devilry to ``/var/devilry``. We use ``/var/devilry`` in this guide, and our example configuration uses ``/var/devilry``. To download devilry into ``/var/devilry``, run:
