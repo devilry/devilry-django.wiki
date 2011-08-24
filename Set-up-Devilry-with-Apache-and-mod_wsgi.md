@@ -4,7 +4,7 @@ This guide assumes you have followed the [[Download and install Devilry]] guide.
 
 ## Setup apache
 
-If you installed in ``/var/devilry`` as the install guide recommends, you can just add the following line to you apache config:
+If you installed in ``/var/devilry`` as the install guide recommends, you can just add the following line to the apache config:
 
     Include /var/devilry/productionenv/server-conf/apache-vhost.conf
 
