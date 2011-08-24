@@ -29,7 +29,7 @@ Visit http://localhost:8000 in a browser. Log in as user:_grandma_ password:_tes
 
 ## What about manage.py??
 
-``bin/django_dev.py`` is just a wrapper for ``manage.py``. All the wrapped does is to add all the local dependencies to you ``PYTHONPATH``.
+``bin/django_dev.py`` is just a wrapper for ``manage.py``. All the wrapper does is to add all the local dependencies to you ``PYTHONPATH``.
 
 ## Next steps
 
