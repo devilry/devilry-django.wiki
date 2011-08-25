@@ -1,3 +1,5 @@
+> **This guide is deprectated**. Use [[Setting up a Devilry development environment]] instead.
+
 ## Download the necessary software
 
 You will need to have Python 2.7 and [git](http://git-scm.com/download) installed.
