@@ -39,3 +39,4 @@ First, [[Create test data using devilryadmin]], and then start the development s
 
 ## See also
 - [[Advantages of buildout]]
+- [[Use a global buildout config to speed up bin/buildout]]
