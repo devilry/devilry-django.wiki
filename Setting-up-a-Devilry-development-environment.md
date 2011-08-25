@@ -1,5 +1,7 @@
 ## Check out Devilry from git
 
+**You should** fork the [Devilry source code](https://github.com/devilry/devilry-django) if you plan on making any changes. In that case, clone your fork instead of the read-only URL given below.
+
     $ git clone https://github.com/devilry/devilry-django.git devilry
     $ cd devilry
 
