@@ -39,7 +39,7 @@ Download all dependencies into subdirectories of the current directory. This may
 
 ## Check that everything works
 
-Run a test server with a in-memory database using:
+Run a test server with an in-memory database using:
 
      ~$ bin/django_production.py testserver ../devilry/devilryadmin/fixtures/grandma.json
 
