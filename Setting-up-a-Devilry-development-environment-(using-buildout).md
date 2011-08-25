@@ -21,7 +21,7 @@ If you wish to use another version of python than the default one to run Devilry
 
 ## Check that everything works
 
-Run a test server with a in-memory database using:
+Run a test server with an in-memory database using:
 
      $ bin/django_dev.py testserver ../devilry/devilryadmin/fixtures/grandma.json
 
