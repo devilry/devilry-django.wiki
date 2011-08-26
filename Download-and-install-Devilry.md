@@ -1,5 +1,3 @@
-**THIS GUIDE IS NOT READY FOR USE**
-
 # Requirements
 
 Devilry requires _python 2.6_, or a later version of _python 2_. Python 3 does not work with devilry at this time.
@@ -41,7 +39,7 @@ Download all dependencies into subdirectories of the current directory. This may
 
 Run a test server with an in-memory database using:
 
-     ~$ bin/django_production.py testserver ../devilry/devilryadmin/fixtures/grandma.json
+     ~$ bin/django_production.py testserver dev_grandma
 
 Visit http://localhost:8000 in a browser. Log in as user:_grandma_ password:_test_. If you need to try the testserver from another machine, add ``--addrport 0.0.0.0:8000`` to the command above.
 
