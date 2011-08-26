@@ -2,7 +2,7 @@ An administrator with access to the machine where devilry is installed (see [[Do
 
 For this purpose, you should use:
 
-    $ cd /to/where/i/installed/devilry/such/as/var/dev/
+    $ cd /to/where/i/installed/devilry/for/example/var/devily/
     $ bin/django_production.py useradd
     $ bin/django_production.py usermod
     $ bin/django_production.py usersearch
