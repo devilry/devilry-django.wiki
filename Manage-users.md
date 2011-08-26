@@ -16,7 +16,7 @@ Run them with ``--help`` for more information.
 
 ### Modify a students email
 
-    $ bin/django_production.py useradd somestudent --email=changedemail@changemyemail.com
+    $ bin/django_production.py usermod somestudent --email=changedemail@changemyemail.com
 
 ### Search for all superadmin users, and only show their usernames
 
