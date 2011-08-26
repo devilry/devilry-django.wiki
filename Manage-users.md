@@ -7,3 +7,17 @@ For this purpose, you should use:
     $ bin/django_production.py usersearch
 
 Run them with ``--help`` for more information.
+
+## Examples
+
+### Create a student
+
+    $ useradd somestudent --email=stuff@example.com
+
+### Modify a students email
+
+    $ useradd somestudent --email=changedemail@changemyemail.com
+
+### Search for all superadmin users, and only show their usernames
+
+    $ usersearch --superusers --username-only
