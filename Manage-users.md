@@ -12,12 +12,12 @@ Run them with ``--help`` for more information.
 
 ### Create a student
 
-    $ useradd somestudent --email=stuff@example.com
+    $ bin/django_production.py useradd somestudent --email=stuff@example.com
 
 ### Modify a students email
 
-    $ useradd somestudent --email=changedemail@changemyemail.com
+    $ bin/django_production.py useradd somestudent --email=changedemail@changemyemail.com
 
 ### Search for all superadmin users, and only show their usernames
 
-    $ usersearch --superusers --username-only
+    $ bin/django_production.py usersearch --superusers --username-only
