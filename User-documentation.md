@@ -7,10 +7,6 @@ The student interface should be intuitive to use. Please post an issue with out 
 * [[Getting started]] is a tutorial for new examiners.
 * [[How to add feedback to many students/groups at once]]
 
-### Old examiner documentation (will be removed soon)
-* [[Commandline client]]
-* [[Hjelp for rettere]] (in Norwegian) (outdated)
-
 ### Known bugs, issues and requested features
 Known bugs, issues and requested features is organized under the [web-examiner](https://github.com/devilry/devilry-django/issues?labels=web-student&sort=created&direction=desc&state=open&page=1) and [commandline-client](https://github.com/devilry/devilry-django/issues?labels=commandline-client&sort=created&direction=desc&state=open&page=1) tags on our issue tracker.
 
