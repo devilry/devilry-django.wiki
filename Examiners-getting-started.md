@@ -6,4 +6,4 @@ Every student is registered on an assignment group. On subjects allowing/demandi
 
 All assignment groups are by default open, which means the student can make new deliveries, and that the assignment hasn't been given a final grade. When a delivery is approved, the assignment group should be closed, which means the assignment has been given a final grade, and the student cannot make more deliveries.
 
-The list of assignment groups will contain 
+The list of assignment groups will contain all the open assignment groups. To get a list of all the open and closed assignment groups, click the "Complete overview of students". 
