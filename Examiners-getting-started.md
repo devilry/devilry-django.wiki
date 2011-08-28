@@ -10,3 +10,5 @@ The list of assignment groups will contain all the open assignment groups. To ge
 
 ## Correcting an assignment
 In the default view of an assignment (the to-do list), just click on an assignment group to start correcting.
+First you'll view a list of the deliveries made for assignment. Normally there'll only be one, but the students can make as many deliveries as they like, so usually you'd select the last one (the one on top). Deliveries made after the deadline will be marked with "After deadline".
+
