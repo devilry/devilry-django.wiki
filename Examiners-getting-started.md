@@ -12,3 +12,6 @@ The list of assignment groups will contain all the open assignment groups. To ge
 In the default view of an assignment (the to-do list), just click on an assignment group to start correcting.
 First you'll view a list of the deliveries made for assignment. Normally there'll only be one, but the students can make as many deliveries as they like, so usually you'd select the last one (the one on top). Deliveries made after the deadline will be marked with "After deadline".
 
+On the top pane there are buttons to quickly go back to the to-do list, to view all the deadlines registered for this assignment group, and a button to close the assignment group.
+
+The "Delivery" pane lets to browse the files on this delivery, and a quick link to view all the other deliveries on this assignment group.
