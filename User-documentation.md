@@ -7,6 +7,10 @@ The student interface should be intuitive to use. Please post an issue with out 
 * [[Examiners getting started]] is a tutorial for new examiners.
 * [[How to add feedback to many students/groups at once]]
 
+### Course administrators
+Course administrators create assignments and administrates the examiners on the course.
+* [[Course adminstrators getting started]]
+
 ### Known bugs, issues and requested features
 Known bugs, issues and requested features is organized under the [web-examiner](https://github.com/devilry/devilry-django/issues?labels=web-student&sort=created&direction=desc&state=open&page=1) tag on our issue tracker.
 
