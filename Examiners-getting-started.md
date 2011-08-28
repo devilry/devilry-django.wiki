@@ -16,3 +16,5 @@ First you'll view a list of the deliveries made for assignment. Normally there'l
 On the top pane there are buttons to quickly go back to the to-do list, to view all the deadlines registered for this assignment group, and a button to close the assignment group.
 
 The "Delivery" pane lets to browse the files on this delivery, and a quick link to view all the other deliveries on this assignment group.
+
+The "Feedback" pane lets you create a feedback on a delivery.
