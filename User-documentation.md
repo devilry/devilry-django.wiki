@@ -9,6 +9,7 @@ The student interface should be intuitive to use. Please post an issue with out 
 
 ### Course administrators
 Course administrators create assignments and administrates the examiners on the course.
+
 * [[Course adminstrators getting started]]
 
 ### Known bugs, issues and requested features
