@@ -4,7 +4,7 @@ The student interface should be intuitive to use. Please post an issue with out 
 ## Examiners
 
 ### (TODO)
-* [[Getting started]] is a tutorial for new examiners.
+* [[Examiners getting started]] is a tutorial for new examiners.
 * [[How to add feedback to many students/groups at once]]
 
 ### Known bugs, issues and requested features
