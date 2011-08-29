@@ -1,5 +1,5 @@
-# Quick links
+# Help
 
-**[[User documentation]]**  
-**[[System administrator documentation]]**  
-**[[Developer documentation]]**  
+**[[Users]]**  
+**[[System administrators]]**  
+**[[Developers]]**  
