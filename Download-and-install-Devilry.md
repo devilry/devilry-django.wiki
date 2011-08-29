@@ -35,6 +35,18 @@ Download all dependencies into subdirectories of the current directory. This may
 
      ~$ bin/buildout
 
+## Edit settings
+Open [production/settings/settings.py](https://github.com/devilry/devilry-django/blob/master/example-productionenv/settings/settings.py) and set settings in the section "MUST BE SET".
+ 
+The default settings for Devilry are stored in devilry/defaults in settings.py and devilry_settings.py.
+The Django settings are documented  [here](https://docs.djangoproject.com/en/dev/topics/settings/)
+
+These settings can be overridden in production/settings/settings.py.
+
+
+
+The Django settings are documented in 
+
 ## Check that everything works
 
 Run a test server with an in-memory database using:
