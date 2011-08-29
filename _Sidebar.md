@@ -1,5 +1,5 @@
 # Help
 
-**[[Users]]**  
-**[[System administrators]]**  
-**[[Developers]]**  
+**[[User documentation]]**  
+**[[System administrator documentation]]**  
+**[[Developer documentation]]**  
