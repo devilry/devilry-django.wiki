@@ -36,7 +36,7 @@ Download all dependencies into subdirectories of the current directory. This may
      ~$ bin/buildout
 
 ## Edit settings
-Open [production/settings/settings.py](https://github.com/devilry/devilry-django/blob/master/example-productionenv/settings/settings.py) in your local install and set settings in the section "MUST BE SET".
+Open [production/settings/settings.py](https://github.com/devilry/devilry-django/blob/master/example-productionenv/settings/settings.py) in your local install and set settings in the section "THESE SETTINGS MUST BE SET".
  
 * The default settings for Devilry are stored in devilry/defaults/ in settings.py and devilry_settings.py.
 * The Django settings are documented [here](https://docs.djangoproject.com/en/dev/topics/settings/)
