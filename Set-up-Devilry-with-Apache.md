@@ -18,7 +18,7 @@ You will need to install the modwsgi module for Apache. On Ubuntu, install the p
 
 ## Want to use FastCGI or SGCI?
 
-You can use other install methods than mod_wsgi with Apache. See [the django docs](https://docs.djangoproject.com/en/1.3/howto/deployment/) for more information.
+You can use other install methods than mod_wsgi with Apache. The only difference in the config would be to replace the _WSGI_ settings. See [the django docs](https://docs.djangoproject.com/en/1.3/howto/deployment/) for more information.
 
 ## Set up a database
 
