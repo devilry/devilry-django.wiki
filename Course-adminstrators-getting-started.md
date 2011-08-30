@@ -17,7 +17,7 @@ Now you will need to add the students to the assignment. Do this by clicking the
 If students can or must work in groups you can create groups containing multiple students. All the students on the group will have access to make deliveries and view the grade given by the examiner(s).
 
 ## Managing examiners
-The examiners who will correct the assignments must be given access to the assignments, or more correctly, the students that they should correct. Do this by marking all the students (groups) that should be given an examiner and press the "Advanced" button and choose "Change examiners". You have a few choices:
+The examiners who will correct the assignments must be given access to the assignments, or more correctly, the student groups that they should correct. Do this by marking all the students (groups) that should be given an examiner and press the "Advanced" button and choose "Change examiners". You have a few choices:
 
 * Replace: Replace the current examiner(s) with the new examiners you choose.
 * Add: Add new examiners to the selected students in addition to the current examiners already registered.
