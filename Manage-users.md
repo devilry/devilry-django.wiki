@@ -3,9 +3,9 @@ An administrator with access to the machine where devilry is installed (see [[Do
 For this purpose, you should use:
 
     $ cd /where/devilry/is/installed/for/example/var/devily/
-    $ bin/django_production.py useradd
-    $ bin/django_production.py usermod
-    $ bin/django_production.py usersearch
+    $ bin/django_production.py devilry_useradd
+    $ bin/django_production.py devilry_usermod
+    $ bin/django_production.py devilry_usersearch
 
 Run them with ``--help`` for more information.
 
@@ -13,12 +13,12 @@ Run them with ``--help`` for more information.
 
 ### Create a student
 
-    $ bin/django_production.py useradd somestudent --email=stuff@example.com
+    $ bin/django_production.py devilry_useradd somestudent --email=stuff@example.com
 
 ### Modify a students email
 
-    $ bin/django_production.py usermod somestudent --email=changedemail@changemyemail.com
+    $ bin/django_production.py devilry_usermod somestudent --email=changedemail@changemyemail.com
 
 ### Search for all superadmin users, and only show their usernames
 
-    $ bin/django_production.py usersearch --superusers --username-only
+    $ bin/django_production.py devilry_usersearch --superusers --username-only
