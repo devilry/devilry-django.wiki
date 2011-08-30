@@ -25,3 +25,4 @@ The examiners who will correct the assignments must be given access to the assig
 * Clear: Remove the examiners from the selected students.
 
 
+The students will now be able to make deliveries on the assignment after the publishing time.
