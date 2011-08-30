@@ -16,6 +16,10 @@ You must also update your ``/var/devilry/productionenv/settings/settings.py`` to
 
 You will need to install the modwsgi module for Apache. On Ubuntu, install the package named libapache2-mod-wsgi.
 
+## Want to use FastCGI or SGCI?
+
+You can use other install methods than mod_wsgi with Apache. See [the django docs](https://docs.djangoproject.com/en/1.3/howto/deployment/) for more information.
+
 ## Set up a database
 
 - [[Set up SQLite for production use]]
