@@ -14,7 +14,7 @@ and adjust ``/var/devilry/productionenv/server-conf/apache-vhost.conf`` to your 
 
 You must also update your ``/var/devilry/productionenv/settings/settings.py`` to work with Apache. Enable (uncomment) DEVILRY_MAIN_PAGE, DEVILRY_LOGOUT_URL, LOGIN_URL, DEVILRY_STATIC_URL and DEVILRY_THEME_URL.
 
-You will need to install the modwsgi module for apache. On Ubuntu, install the package named libapache2-mod-wsgi.
+You will need to install the modwsgi module for Apache. On Ubuntu, install the package named libapache2-mod-wsgi.
 
 ## Set up a database
 
