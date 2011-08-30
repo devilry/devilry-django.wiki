@@ -3,11 +3,10 @@ The student interface should be intuitive to use. Please post an issue with out 
 
 ## Examiners
 
-### (TODO)
 * [[Examiners getting started]] is a tutorial for new examiners.
 * [[How to add feedback to many students/groups at once]]
 
-### Course administrators
+## Course administrators
 Course administrators create assignments and administrates the examiners on the course.
 
 * [[Course adminstrators getting started]]
