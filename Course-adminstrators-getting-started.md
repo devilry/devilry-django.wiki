@@ -9,3 +9,17 @@ When saving, you will be presented with a new view where you must choose a _grad
 ## Grade Editor
 The Grade editor will handle the grading the students assignments. To choose a grade editor, press the button "Grade Editor" in the toolbar, and from the drop down, press "Change grade editor".
 For assignments graded approved/not approved, you should choose the "Approved" editor. If you have the need to set exact points you should choose the editor named "Manual".
+
+## Adding students
+Now you will need to add the students to the assignment. Do this by clicking the "Students" button at the left on the toolbar. Click the "Create groups" button and choose either "manually" or an automated import made for your local institution if that is available. The next step is to create a deadline for the assignment and then you're done.
+You should now be back in the students interface and you're now ready to manage the examiners.
+
+## Managing examiners
+The examiners who will correct the assignments must be given access to the assignments. Do this by marking all the students (groups) that should be given an examiner and press the "Advanced" button and choose "Change examiners". You have a few choices:
+
+* Replace: Replace the current examiner(s) with the new examiners you choose.
+* Add: Add new examiners to the selected students in addition to the current examiners already registered.
+* Random distribute: Randomly distribute examiners of your choosing on the selected students.
+* Clear: Remove the examiners from the selected students.
+
+
