@@ -13,6 +13,7 @@ For assignments graded approved/not approved, you should choose the "Approved" e
 ## Adding students
 Now you will need to add the students to the assignment. Do this by clicking the "Students" button at the left on the toolbar. Click the "Create groups" button and choose either "manually" or an automated import made for your local institution if that is available. The next step is to create a deadline for the assignment and then you're done.
 
+### Groups / student teamwork
 If students can or must work in groups you can create groups containing multiple students. All the students on the group will have access to make deliveries and view the grade given by the examiner(s).
 
 ## Managing examiners
