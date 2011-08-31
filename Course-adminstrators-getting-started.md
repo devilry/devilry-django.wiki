@@ -1,17 +1,17 @@
 As a course administrator you will administer the assignments on a period (semester) and the examiners/correctors. In the administer tab you can search for the subjects/periods (semesters) where you are registered as administrator. 
 
 ## Creating assignments
-To create an assignment, click the button named "Assignment". Here you'll need to enter the name of the assignment and the period (semester) where this assignment belongs. Most will only have one period to choose from.
+To create an assignment, click the button named _Assignment_. Here you'll need to enter the name of the assignment and the period (semester) where this assignment belongs. Most will only have one period to choose from.
 The publishing time is when the students will be able to see the assignment.
 
 When saving, you will be presented with a new view where you must choose a _grade editor_.
 
 ## Grade Editor
-The Grade editor will handle the grading the students assignments. To choose a grade editor, press the button "Grade Editor" in the toolbar, and from the drop down, press "Change grade editor".
+The Grade editor will handle the grading the students assignments. To choose a grade editor, press the button "Grade Editor" in the toolbar, and from the drop down, press _Change grade editor_.
 For assignments graded approved/not approved, you should choose the "Approved" editor. If you have the need to set exact points you should choose the editor named "Manual".
 
 ## Adding students
-Now you will need to add the students to the assignment. Do this by clicking the "Students" button at the left on the toolbar. Click the "Create groups" button and choose either "manually" or an automated import made for your local institution if that is available. The next step is to create a deadline for the assignment and then you're done.
+Now you will need to add the students to the assignment. Do this by clicking the "Students" button at the left on the toolbar. Click the "Create groups" button and choose either _manually_ or an automated import made for your local institution if that is available. The next step is to create a deadline for the assignment and then you're done.
 
 ### Groups / student teamwork
 If students can or must work in groups you can create groups containing multiple students. All the students on the group will have access to make deliveries and view the grade given by the examiner(s).
