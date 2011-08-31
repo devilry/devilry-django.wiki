@@ -1,7 +1,7 @@
 Enter the install directory of Devilry.
 
     $ cd /where/devilry/is/installed/for/example/var/devily/
-    $ find . -name "*.pyc" -exec rm -rf {} \;
+    $ find . -name "*.pyc" -exec rm -f {} \;
     $ git pull
     $ productionenv/bin/django_production.py collectstatic
 
