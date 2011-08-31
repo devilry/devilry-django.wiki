@@ -5,4 +5,4 @@ Enter the install directory of Devilry.
     $ find . -name "*.pyc" -exec rm -f {} \;
     $ productionenv/bin/django_production.py collectstatic
 
-Now you need to restart the apache server and the FastCGI or similar servers.
+Now you need to restart the web server serving Devilry, such as Apache (if using _mod\_wsgi_), or the FastCGI server or similar.
