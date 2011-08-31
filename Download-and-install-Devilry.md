@@ -11,7 +11,7 @@ Currently we only provide devilry through our git reposity on GitHub. For produc
     ~$ cd devilry
     ~$ git checkout latest-stable
 
-This will get you the latest _stable_ version of Devilry. To update Devilry, see [[Maintaining devilry in a production environment]]. You can also [[Check out a specific version of Devilry]].
+This will get you the latest _stable_ version of Devilry. To update Devilry, see [[Updating devilry in a production environment]]. You can also [[Check out a specific version of Devilry]].
 
 
 # Install
