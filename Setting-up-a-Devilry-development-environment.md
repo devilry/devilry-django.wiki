@@ -1,3 +1,7 @@
+## Note for windows users
+
+This guide works on windows as well. You will need a working [git](http://help.github.com/win-set-up-git/) and [python](http://python.org) environment. Furthermore, you have to use ``\`` instead of ``/``, and ``python.exe`` instead of ``python``.
+
 ## Check out Devilry from git
 
 **You should** fork the [Devilry source code](https://github.com/devilry/devilry-django) if you plan on making any changes. In that case, clone your fork instead of the read-only URL given below.
