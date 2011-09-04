@@ -1,8 +1,7 @@
-As a course administrator you will administer the assignments on a period (semester) and the examiners/correctors. In the administer tab you can search for the subjects/periods (semesters) where you are registered as administrator. 
+As a course administrator you can administer the assignments on a period (semester) and the examiners/correctors. To enter the _administrator_ interface in devilry, select the _administrator_ tab once you are logged in. In the _administrator_ tab, you can search for anything related to the subjects/periods (semesters) where you are registered as administrator.
 
 ## Creating assignments
-To create an assignment, click the button named _Assignment_. Here you'll need to enter the name of the assignment and the period (semester) where this assignment belongs. Most will only have one period to choose from.
-The publishing time is when the students will be able to see the assignment.
+To create an assignment, click the button named _Assignment_. Here you need to enter the name of the assignment and the period (semester) where this assignment belongs. The publishing time is when the students will be able to see the assignment.
 
 When saving, you will be presented with a new view where you must choose a _grade editor_.
 
