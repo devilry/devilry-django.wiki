@@ -30,7 +30,11 @@ The Grade editor will handle the grading the students assignments. To choose a g
 For assignments graded approved/not approved, you should choose the "Approved" editor. If you have the need to set exact points you should choose the editor named "Manual".
 
 ## Manage examiners
-The examiners who will correct the assignments must be given access to the assignments, or more correctly, the student groups that they should correct. Do this by marking all the students (groups) that should be given an examiner and press the "Advanced" button and choose "Change examiners". You have a few choices:
+The examiners who will correct the assignments must be given access to the assignments, or more correctly, the student groups that they should correct.
+
+![Screenshot](images/administrator-select-set-examiners.png)
+
+Do this by marking all the students (groups) that should be given an examiner and press the "Advanced" button and choose "Change examiners". You have a few choices:
 
 * Replace: Replace the current examiner(s) with the new examiners you choose.
 * Add: Add new examiners to the selected students in addition to the current examiners already registered.
