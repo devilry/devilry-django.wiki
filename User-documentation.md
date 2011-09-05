@@ -14,6 +14,8 @@ Administrators can be set on any level in Devilry, from Node to Assignment.
 
 * [[Course adminstrators getting started]]. How to manage a course/subject in devilry. Includes how to create assignments.
 * [[Administrators getting started]]
+* [[Play student or examiner when you an administrator]]
+* [[Let students examine/correct other students deliveries]]
 
 ### Known bugs, issues and requested features
 Known bugs, issues and requested features is organized under the [web-admin](https://github.com/devilry/devilry-django/issues?labels=web-admin&sort=created&direction=desc&state=open&page=1) tag on our issue tracker.
