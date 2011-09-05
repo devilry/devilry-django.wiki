@@ -5,6 +5,7 @@ The student interface should be intuitive to use. Please post an issue with out 
 
 * [[Examiners getting started]] is a tutorial for new examiners.
 * [[How to add feedback to many students/groups at once]]
+* [[How to create a new deadline]]. What to do when students are sick, or when you need to move the deadline of an assignment.
 
 ### Known bugs, issues and requested features
 Known bugs, issues and requested features is organized under the [web-examiner](https://github.com/devilry/devilry-django/issues?labels=web-student&sort=created&direction=desc&state=open&page=1) tag on our issue tracker.
@@ -16,6 +17,7 @@ Administrators can be set on any level in Devilry, from Node to Assignment.
 * [[Administrators getting started]]
 * [[Play student or examiner when you an administrator]]
 * [[Let students examine (correct) other students deliveries]]
+* [[How to create a new deadline]]. What to do when students are sick, or when you need to move the deadline of an assignment.
 
 ### Known bugs, issues and requested features
 Known bugs, issues and requested features is organized under the [web-admin](https://github.com/devilry/devilry-django/issues?labels=web-admin&sort=created&direction=desc&state=open&page=1) tag on our issue tracker.
