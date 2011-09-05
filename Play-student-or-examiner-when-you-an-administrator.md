@@ -1,0 +1,1 @@
+You can make yourself student and examiner if you wish to see how Devilry works for them. You can even make yourself student and examiner on the same assignment group.
