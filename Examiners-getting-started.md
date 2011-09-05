@@ -1,4 +1,4 @@
-As an examiner you will be registered for correcting assignments on at least one subject (course). You will get an overview of the subjects by clicking the "Examine" tab on your dashboard.
+As an examiner you will be registered for correcting assignments on at least one subject (course). You will get an overview of the subjects by clicking the _Examine_ tab on your dashboard.
 
 For each course all the assignments are listed, and by clicking the assignment you'll get an overview of all the assignment groups. This is a to-do list; a list of all the assignment groups that haven't been given a final grade.
 
