@@ -19,6 +19,7 @@ Administrators can be set on any level in Devilry, from Node to Assignment.
 * [[Play student or examiner when you an administrator]]
 * [[Let students examine (correct) other students deliveries]]
 * [[How to create a new deadline]]. What to do when students are sick, or when you need to move the deadline of an assignment.
+* [[Advanced search]]. How to find _needles in a haystack_ using the _search for anything_ field.
 
 ### Known bugs, issues and requested features
 Known bugs, issues and requested features is organized under the [web-admin](https://github.com/devilry/devilry-django/issues?labels=web-admin&sort=created&direction=desc&state=open&page=1) tag on our issue tracker.
