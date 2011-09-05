@@ -6,22 +6,28 @@ As a course administrator you can administer the assignments on a period (semest
 ## The dashboard
 In the _administrator_ tab, you can search for anything related to the subjects/periods (semesters) where you are registered as administrator.
 
-## Creating assignments
+## Create an assignment
+
+![Screenshot](images/administrator-select-create-assignment.png)
+
 To create an assignment, click the button named _Assignment_. Here you need to enter the name of the assignment and the period (semester) where this assignment belongs. The publishing time is when the students will be able to see the assignment.
-
-When saving, you will be presented with a new view where you must choose a _grade editor_.
-
-## Grade Editor
-The Grade editor will handle the grading the students assignments. To choose a grade editor, press the button "Grade Editor" in the toolbar, and from the drop down, press _Change grade editor_.
-For assignments graded approved/not approved, you should choose the "Approved" editor. If you have the need to set exact points you should choose the editor named "Manual".
 
 ## Add students
 _Only_ students added to an assignment can add deliveries to it. Other student do not even see the assignment in Devilry.
 
-Add students by clicking the "Students" button at the left on the toolbar. Click the _Create groups_-button and choose either _manually_ or an automated import made for your local institution if that is available. The next step is to create a deadline for the assignment and then you're done.
+![Screenshot](images/administrator-select-students-window-button.png)
+
+![Screenshot](images/administrator-select-create-groups.png)
+
+Add students by clicking the _Students_-button at the left on the toolbar. Click the _Create groups_-button and choose either _manually_ or an automated import made for your local institution if that is available. The next step is to create a deadline for the assignment and then you're done.
 
 ### Groups / student teamwork
 If students can or must work in groups you can create groups containing multiple students. All the students on the group will have permission to make deliveries and view the grade given by the examiner(s).
+
+
+## Grade Editor
+The Grade editor will handle the grading the students assignments. To choose a grade editor, press the button "Grade Editor" in the toolbar, and from the drop down, press _Change grade editor_.
+For assignments graded approved/not approved, you should choose the "Approved" editor. If you have the need to set exact points you should choose the editor named "Manual".
 
 ## Manage examiners
 The examiners who will correct the assignments must be given access to the assignments, or more correctly, the student groups that they should correct. Do this by marking all the students (groups) that should be given an examiner and press the "Advanced" button and choose "Change examiners". You have a few choices:
