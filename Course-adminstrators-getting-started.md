@@ -1,5 +1,5 @@
 ## Choose the administrator interface
-As a course administrator you can administer the assignments on a period (semester) and the examiners/correctors. To enter the _administrator_ interface, select the _administrator_ tab once you are logged in.
+As a course administrator, you can administer the assignments on a period (semester) and the examiners/correctors. To enter the _administrator_ interface, select the _administrator_ tab once you are logged in.
 
 ![How to choose the administrator interface](images/administrator-interface-highlight-tab.png)
 
@@ -13,7 +13,7 @@ In the _administrator_ tab, you can search for anything related to the subjects/
 To create an assignment, click the button named _Assignment_. Here you need to enter the name of the assignment and the period (semester) where this assignment belongs. The publishing time is when the students will be able to see the assignment.
 
 ## Add students
-_Only_ students added to an assignment can add deliveries to it. Other student do not even see the assignment in Devilry.
+_Only_ students added to an [[AssignmentGroup]] on an assignment can add deliveries to the assignment. Other student do not even see the assignment in Devilry.
 
 ![Screenshot](images/administrator-select-students-window-button.png)
 
@@ -22,28 +22,28 @@ _Only_ students added to an assignment can add deliveries to it. Other student d
 Add students by clicking the _Students_-button at the left on the toolbar. Click the _Create groups_-button and choose either _manually_ or an automated import made for your local institution if that is available. The next step is to create a deadline for the assignment and then you're done.
 
 ### Groups / student teamwork
-If students can or must work in groups you can create groups containing multiple students. All the students on the group will have permission to make deliveries and view the grade given by the examiner(s).
+If students can or must work in groups you can create [[AssignmentGroup]]s containing multiple students. All the students on the [[AssignmentGroup]] will have permission to make deliveries and view the grade given by the examiner(s).
 
 
 ## Choose a grade Editor
-The Grade editor defines how examiners give feedback to students on the assignments. To choose a grade editor, press the button "Grade Editor" in the toolbar, and from the drop down, press _Change grade editor_.
+The _grade editor_ defines how examiners give feedback to students on the assignment. To choose a _grade editor_, press the button "Grade Editor" in the toolbar, and from the drop down, press _Change grade editor_.
 
 - For assignments graded approved/not approved, you should choose the **Approved** editor.
 - **Simple schema/form** is good for assignments where multiple parts should be evaluated individually. For example: assignments with multiple subsections, or assignments where students should deliver multiple files, and each file is evaluated individually.
 - With the **Automatic grading**-editor, you can map a range of points to a text. For example: _E_ requires 20 points, _D_ requires 40 points, ..., _A_ requires 90 points. Examiners provides the number of points, and Devilry automatically sets the grade as you have specified.
 
-### Important notice about grade editor
+### Important notice about grade editors
 You can change and re-configure the grade editor at any time. However changes to the grade editor does not affect feedbacks that have already been given. Therefore, it is rarely a good idea to change the grade editor once the examiners have started their work.
 
 
 ## Manage examiners
-The examiners who will correct the assignments must be given access to the assignments, or more correctly, the student groups that they should correct.
+The examiners who will correct the deliveries made by students must be given access to the assignments. More correctly, they must be added as examiners on the [[AssignmentGroup]]s that they should correct/give feedback to.
 
 ![Screenshot](images/administrator-select-set-examiners.png)
 
 Do this by marking all the students (groups) that should be given an examiner and press the "Advanced" button and choose "Change examiners". You have a few choices:
 
-* Replace: Replace the current examiner(s) with the new examiners you choose.
-* Add: Add new examiners to the selected students in addition to the current examiners already registered.
-* Random distribute: Randomly distribute examiners of your choosing on the selected students.
-* Clear: Remove the examiners from the selected students.
+* _Replace:_ Replace the current examiner(s) with the new examiners you choose.
+* _Add:_ Add new examiners to the selected students in addition to the current examiners already registered.
+* _Random distribute:_ Randomly distribute examiners of your choosing on the selected students.
+* _Clear:_ Remove the examiners from the selected students.
