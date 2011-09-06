@@ -9,5 +9,3 @@ Please choose your _role_ as a user of Devilry:
 * **[[Developer]]**.
 
 Check out the our website [[http://devilry.org]] for general information.
-
-## Administrators
