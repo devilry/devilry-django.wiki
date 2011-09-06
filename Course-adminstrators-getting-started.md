@@ -25,9 +25,16 @@ Add students by clicking the _Students_-button at the left on the toolbar. Click
 If students can or must work in groups you can create groups containing multiple students. All the students on the group will have permission to make deliveries and view the grade given by the examiner(s).
 
 
-## Grade Editor
-The Grade editor will handle the grading the students assignments. To choose a grade editor, press the button "Grade Editor" in the toolbar, and from the drop down, press _Change grade editor_.
-For assignments graded approved/not approved, you should choose the "Approved" editor. If you have the need to set exact points you should choose the editor named "Manual".
+## Choose a grade Editor
+The Grade editor defines how examiners give feedback to students on the assignments. To choose a grade editor, press the button "Grade Editor" in the toolbar, and from the drop down, press _Change grade editor_.
+
+- For assignments graded approved/not approved, you should choose the **Approved** editor.
+- **Simple schema/form** is good for assignments where multiple parts should be evaluated individually. For example: assignments with multiple subsections, or assignments where students should deliver multiple files, and each file is evaluated individually.
+- With the **Automatic grading**-editor, you can map a range of points to a text. For example: _E_ requires 20 points, _D_ requires 40 points, ..., _A_ requires 90 points. Examiners provides the number of points, and Devilry automatically sets the grade as you have specified.
+
+### Important notice about grade editor
+You can change and re-configure the grade editor at any time. However changes to the grade editor does not affect feedbacks that have already been given. Therefore, it is rarely a good idea to change the grade editor once the examiners have started their work.
+
 
 ## Manage examiners
 The examiners who will correct the assignments must be given access to the assignments, or more correctly, the student groups that they should correct.
