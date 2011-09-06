@@ -28,9 +28,7 @@ If students can or must work in groups you can create [[AssignmentGroup]]s conta
 ## Choose a grade Editor
 The _grade editor_ defines how examiners give feedback to students on the assignment. To choose a _grade editor_, press the button "Grade Editor" in the toolbar, and from the drop down, press _Change grade editor_.
 
-![Screenshot](images/administrator-grade-editor-menu.png)
-
-![Screenshot](images/administrator-grade-editor-selection.png)
+![Screenshot](images/administrator-grade-editor-menu-and-selection.png)
 
 - For assignments graded approved/not approved, you should choose the **Approved** editor.
 - **Simple schema/form** is good for assignments where multiple parts should be evaluated individually. For example: assignments with multiple subsections, or assignments where students should deliver multiple files, and each file is evaluated individually.
