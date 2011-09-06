@@ -15,9 +15,7 @@ To create an assignment, click the button named _Assignment_. Here you need to e
 ## Add students
 _Only_ students added to an [[AssignmentGroup]] on an assignment can add deliveries to the assignment. Other student do not even see the assignment.
 
-![Screenshot](images/administrator-select-students-window-button.png)
-
-![Screenshot](images/administrator-select-create-groups.png)
+![Screenshot](images/administrator-create-groups.png)
 
 Add students by clicking the _Students_-button at the left on the toolbar. Click the _Create groups_-button and choose either _manually_ or an automated import made for your local institution if that is available. The next step is to create a deadline for the assignment and then you're done.
 
