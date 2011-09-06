@@ -1,6 +1,4 @@
-# Welcome to the Devilry wiki
-
-Please choose your _role_ as a user of Devilry:
+Welcome to the Devilry wiki. Please choose your _role_ as a user of Devilry:
 
 * **[[Student]]s** add deliveries 
 * **[[Examiner]]s** correct deliveries made by students. This process is also referred to as giving feedback.
