@@ -1,5 +1,13 @@
+# Welcome to the Devilry wiki
+
+Please choose your _role_ as a user of Devilry:
+
+* **[[Student]]s** add deliveries 
+* **[[Examiner]]s** correct deliveries made by students. This process is also referred to as giving feedback.
+* **[Administrator]]s** usually administer one or more Subjects/courses, however devilry is flexible in this regard, so some administrators have access to _everything_ while others have access only to a single assignment.
+* **[[SystemAdministrator]]s** are the ones who install and set up devilry.
+* **[[Developer]]**.
+
 Check out the our website [[http://devilry.org]] for general information.
 
-* [[User documentation]]. For _normal_ users, such as students, examiners and administrators.
-* [[System administrator documentation]].
-* [[Developer documentation]]
+## Administrators
