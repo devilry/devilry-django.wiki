@@ -7,3 +7,6 @@ Welcome to the Devilry wiki. Please choose your _role_ as a user of Devilry:
 * [[Developer]]
 
 Check out the our website [[http://devilry.org]] for general information.
+
+## Please contribute
+This is a [Wiki](http://en.wikipedia.org/wiki/Wiki). Everyone can contribute. Just create a GitHub user and edit the pages.
