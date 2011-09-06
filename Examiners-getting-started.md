@@ -12,7 +12,7 @@ On the examiner _dashboard_, assignments where you are examiners are listed orde
 
 ## The to-do list
 
-![Screenshot](images/examiner-highlight-tab.png)
+![Screenshot](images/examiner-select-from-todo.png)
 
 When you choose an assignment on the _dashboard_, you enter a view where your to-do list is in the center. Choose an [[AssignmentGroup]] that you want to give feedback to.
 
