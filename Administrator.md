@@ -1,4 +1,4 @@
-**[Administrator]]s** usually administer one or more Subjects/courses, however devilry is flexible in this regard, so some administrators have access to _everything_ while others have access only to a single assignment.
+Administrator usually administer one or more Subjects/courses, however devilry is flexible in this regard, so some administrators have access to _everything_ while others have access only to a single assignment.
 
 * [[Course adminstrators getting started]]. How to manage a course/subject in devilry. Includes how to create assignments.
 * [[Play student or examiner when you an administrator]]
