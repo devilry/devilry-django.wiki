@@ -1,0 +1,1 @@
+Open the _Manage assignments groups_ view by choosing the appropriate assignment in the _current_ [[Period]]. Choose the student or students you wish to approve. Click _advanced_, and choose _Mark as delivered in a previous period_.
