@@ -9,6 +9,7 @@ Check out the our website [[http://devilry.org]] for general information.
 
 ## Please contribute
 Devilry is an open source project that encourage everyone to contribute.
+
 - This is a [Wiki](http://en.wikipedia.org/wiki/Wiki). Everyone can contribute. Just create a GitHub user and edit the pages.
 - *[Submit issues](https://github.com/devilry/devilry-django/issues)* if you detect any bugs, or have an idea that may improve Devilry. Improvements may be anything from changing the text of a button to major overhaul of an entire view.
 - Help us [[develop Devilry]].
