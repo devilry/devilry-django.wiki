@@ -5,7 +5,7 @@
 * [[How to write API documentation]]
 * [[How to contribute code to Devilry]]
 * [[How the devilry source is organized]]
-* [[Installing python and django locally]]
+* [[Installing Python locally]]
 
 
 ## RESTful web service client API and libraries
