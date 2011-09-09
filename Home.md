@@ -11,7 +11,7 @@ Check out the our website <http://devilry.org> for general information.
 Devilry is an open source project that encourage everyone to contribute.
 
 - This is a [Wiki](http://en.wikipedia.org/wiki/Wiki). Everyone can contribute. Just create a GitHub user and edit the pages.
-- *[Submit issues](https://github.com/devilry/devilry-django/issues)* if you detect any bugs, or have an idea that may improve Devilry. Improvements may be anything from changing the text of a button to major overhaul of an entire view.
+- [Submit issues](https://github.com/devilry/devilry-django/issues) if you detect any bugs, or have an idea that may improve Devilry. Improvements may be anything from changing the text of a button to major overhaul of an entire view.
 - Help us develop Devilry.
     - Check out the [[Developer]] section of the Wiki.
     - Students taking the UiO course [INF3331](http://www.uio.no/studier/emner/matnat/ifi/INF3331/h11/) can do this as part of their studies. Please contact us at [devilry-support@ifi.uio.no](mailto:devilry-support@ifi.uio.no) if you want help to integrate development of devilry in your subject/course.
