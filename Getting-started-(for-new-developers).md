@@ -1,7 +1,7 @@
 * [Learn Python](http://docs.python.org/tutorial/index.html)
 * [Learn Django](https://docs.djangoproject.com/en/dev/intro/tutorial01/) You can skip the parts about Djangos admin site, since it's not used in Devilry.
 * Additional Django knowledge that you need to understand Devilry:
-    * Testing. https://docs.djangoproject.com/en/1.3/topics/testing/
+    * [Testing](https://docs.djangoproject.com/en/1.3/topics/testing/)
 * Learn about RESTful web (TODO: links and how to integrate with Django).
     *  Read http://tomayko.com/writings/rest-to-my-wife
 * Learn web standards (HTML, CSS, JavaScript):
