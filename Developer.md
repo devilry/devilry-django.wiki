@@ -1,10 +1,12 @@
 ## Getting started
 * [[Getting started (for new developers)]]
 * [[Setting up a Devilry development environment]]
-* [[GIT help]]
-* [[How to write API documentation]]
 * [[How to contribute code to Devilry]]
 * [[How the devilry source is organized]]
+
+## Help for specific tasks
+* [[GIT help]]
+* [[How to write API documentation]]
 * [[Installing Python locally]]
 
 
