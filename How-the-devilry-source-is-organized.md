@@ -6,7 +6,7 @@ All python code for Devilry except for client side code. Devilry is organized as
 Each application should not depend on other applications except _core_ (see below), however if depending on another application is natural, this should be documented in the module api docs (``in devily/apps/[appname]/__init__.py``). Note that this restriction is currently breached without documentation is several devilry apps, however new apps should try to be standalone, or at least document dependencies.
 
 ### devilry/apps/core/
-The devilry core data model. Currently maintained by [Bendik R. Opstad](https://github.com/bendikro).
+The devilry core data model.
 
 ## devilry/utils/
 General python modules that does not belong naturally within an app.
