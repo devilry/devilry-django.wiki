@@ -15,12 +15,3 @@
   * Devilry is a set of Django applications, so all you really need is the [Django docs](https://docs.djangoproject.com/en/dev/).
   * [[Setting up a Devilry development environment]]
   * [[How the devilry source is organized]]
-
-
-# Important extra info
-
-In your shell configfile (.bashrc, .zshrc etc) you will need:
-<pre>export DJANGO_SETTINGS_MODULE=devilry.projects.dev.settings</pre>
-
-Devilry requires docutils. Docutils is often available in package managers (apt, port, ....). Or you can install it with:
-<pre>sudo easy_install docutils</pre>
