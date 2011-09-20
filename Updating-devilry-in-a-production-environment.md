@@ -4,5 +4,6 @@ Enter the install directory of Devilry.
     $ git pull
     $ find . -name "*.pyc" -exec rm -f {} \;
     $ productionenv/bin/django_production.py collectstatic
+    $ productionenv/bin/django_production.py devilry_extjs_jsmerge
 
 Now you need to restart the web server serving Devilry, such as Apache (if using _mod\_wsgi_), or the FastCGI server or similar.
