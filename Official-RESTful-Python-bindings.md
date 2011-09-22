@@ -27,11 +27,17 @@ print StudentSimplifiedAssignmentGroup.search(logincookie)
 print ExaminerSimplifiedAssignmentGroup.search(logincookie)
 print AdministratorSimplifiedAssignmentGroup.search(logincookie)
 
-# Complex queries
-print StudentSimplifiedAssignmentGroup.search(logincookie, 'superman', limit=5)
-print ExaminerSimplifiedAssignmentGroup.search(logincookie,
-                                               filters=[{'field':'short_name', 'comp':'exact', 'value':'duck1080'},
-                                                        {'field':'parentnode__short_name', 'comp':'exact', 'value':'fall2011'}])
+# Search for AssignmentGroups matching 'superman'. This is the same as writing
+# text into the search field in the website. It matches any AssignmentGroup related to
+# superman (I.E.: examiner usernames, subject names, student usernames, candidate IDs, ...)
+print AdministratorSimplifiedAssignmentGroup.search(logincookie, query='superman', limit=5)
+
+# More precise search using filters.
+# This filter searches for any AssignmentGroup within the period fall2011
+# within the duck1080 subject.
+print AdministratorSimplifiedAssignmentGroup.search(logincookie,
+                                                    filters=[{'field':'parentnode__short_name', 'comp':'exact', 'value':'duck1080'},
+                                                             {'field':'parentnode__parentnode__short_name', 'comp':'exact', 'value':'fall2011'}])
 ```
 
 
