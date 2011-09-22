@@ -8,7 +8,7 @@ The official Python RESTful client library is in [devilryrestfullib/](https://gi
 ## A very simple example (explained in detail in the next section)
 
 ```python
-from devilryrestfullib import login, RestfulFactory, HttpResponseBadRequest
+from devilryrestfullib import login, RestfulFactory
 
 devilry_url = 'https://devilry.example.com'
 
