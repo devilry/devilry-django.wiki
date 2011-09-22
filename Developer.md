@@ -10,10 +10,9 @@
 * [[Installing Python locally]]
 
 
-## RESTful web service client API and libraries
+## Communicating with Devilry from any programming language
 
-* [[RESTful web service API - community docs]]
-* [Official documentation for the RESTful API](http://devilry.org/devilry-django/dev/)
+[[RESTful web service API - community docs]]
 
 
 ## Web tech (HTML,CSS,JavaScript,...)
