@@ -1,0 +1,63 @@
+The official Python RESTful client library is in [devilryrestfullib/](https://github.com/devilry/devilry-django/tree/master/devilryrestfullib) in the devilry source code. This is a standalone library with no dependencies outside Python 2.6 or later. Install it using:
+
+    $ sudo easy_install devilryrestfullib
+
+(MISSING: windows install instructions)
+
+
+## A very simple example (explained in detail in the next section)
+
+```python
+from devilryrestfullib import login, RestfulFactory, HttpResponseBadRequest
+
+devilry_url = 'https://devilry.example.com'
+
+# Log in
+login_url = '{0}/authenticate/login'.format(devilry_url)
+logincookie = login(login_url, username='myuser', password='secret')
+
+# Load AssignmentGroup APIs for student, examiner and admins
+restful_factory = RestfulFactory(devilry_url)
+StudentSimplifiedAssignmentGroup = restful_factory.make('/student/restfulsimplifiedassignmentgroup/')
+ExaminerSimplifiedAssignmentGroup = restful_factory.make('/examiner/restfulsimplifiedassignmentgroup/')
+AdministratorSimplifiedAssignmentGroup = restful_factory.make('/administrator/restfulsimplifiedassignmentgroup/')
+
+# Search for AssignmentGroups that we have access to as student, examiner and admin
+print StudentSimplifiedAssignmentGroup.search(logincookie)
+print ExaminerSimplifiedAssignmentGroup.search(logincookie)
+print AdministratorSimplifiedAssignmentGroup.search(logincookie)
+
+# Complex queries
+print StudentSimplifiedAssignmentGroup.search(logincookie, 'superman', limit=5)
+print ExaminerSimplifiedAssignmentGroup.search(logincookie,
+                                               filters=[{'field':'short_name', 'comp':'exact', 'value':'duck1080'},
+                                                        {'field':'parentnode__short_name', 'comp':'exact', 'value':'fall2011'}])
+```
+
+
+## Example explained
+
+### Log in
+
+The URL and parameters depends on the method used to authenticate users at your institution. This example is correct if you host devilry at ``https://devilry.example.com``, and login using the default authentication method provided by Devilry. For local developer deployments of Devilry, the URL is usually ``http://localhost:8000``.
+
+The login method submits a normal HTTP POST request, so any authentication portal using this method should work with the method. You only have to send the correct name/value pairs for each form field, and the correct URL. For example, at UiO, we use (notice that we use user instead of username because the login form has sligtly different naming than the form used by default in Devilry):
+
+```python
+devilry_url = 'https://devilry.ifi.uio.no'
+login_url = '{0}/login'.format(devilry_url)
+logincookie = login(login_url, user='myuser', password='secret')
+```
+
+### Load APIs
+
+``restful_factory.make(...)`` returns as Python-wrapper for the [Official API documentation for the RESTful API]([Official API documentation for the RESTful API](http://devilry.org/devilry-django/dev/public_restful_api.html). In this example we load the API for AssignmentGroup for student, examiner and administrator.
+
+### Use the APIs
+
+We only show how to perform search in this example.
+
+
+## More examples
+
+Please see the examples directory in the [devilryrestfullib/](https://github.com/devilry/devilry-django/tree/master/devilryrestfullib) source code for examples with more complex queries and examples on how to _create_, _update_ and _delete_. Course administrators are likely to be interested in ``periodstats.py``, which show how to gather information about all students on every assignment in a period.
