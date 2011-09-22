@@ -12,6 +12,8 @@ In the _administrator_ tab, you can search for anything related to the subjects/
 
 To create an assignment, click the button named _Assignment_. Here you need to enter the name of the assignment and the period (semester) where this assignment belongs. The publishing time is when the students will be able to see the assignment.
 
+If you only use Devilry to give feedback, but students deliver through an alternative channel, remember to select _non-electronic_ in the field labled _how students add deliveries_. This can also be used if the students deliver through an alternative electronic system such as email.
+
 ## Add students
 _Only_ students added to an [[AssignmentGroup]] on an assignment can add deliveries to the assignment. Other student do not even see the assignment.
 
