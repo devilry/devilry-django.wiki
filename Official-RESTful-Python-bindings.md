@@ -60,4 +60,4 @@ We only show how to perform search in this example.
 
 ## More examples
 
-Please see the examples directory in the [devilryrestfullib/](https://github.com/devilry/devilry-django/tree/master/devilryrestfullib) source code for examples with more complex queries and examples on how to _create_, _update_ and _delete_. Course administrators are likely to be interested in ``periodstats.py``, which show how to gather information about all students on every assignment in a period.
+Please see the [examples directory](https://github.com/devilry/devilry-django/tree/master/devilryrestfullib/examples) in the devilryrestfullib/ source code for examples with more complex queries and examples on how to _create_, _update_ and _delete_. Subject administrators are likely to be interested in ``periodstats.py``, which show how to gather information about all students on every assignment in a period.
