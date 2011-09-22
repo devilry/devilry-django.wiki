@@ -41,17 +41,18 @@ print ExaminerSimplifiedAssignmentGroup.search(logincookie,
 
 The URL and parameters depends on the method used to authenticate users at your institution. This example is correct if you host devilry at ``https://devilry.example.com``, and login using the default authentication method provided by Devilry. For local developer deployments of Devilry, the URL is usually ``http://localhost:8000``.
 
-The login method submits a normal HTTP POST request, so any authentication portal using this method should work with the method. You only have to send the correct name/value pairs for each form field, and the correct URL. For example, at UiO, we use (notice that we use user instead of username because the login form has sligtly different naming than the form used by default in Devilry):
+The login method submits a normal HTTP POST request, so any authentication portal using this method should work with the method. You only have to send the correct name/value pairs for each form field, and the correct URL. For example, at UiO, we use:
 
 ```python
 devilry_url = 'https://devilry.ifi.uio.no'
 login_url = '{0}/login'.format(devilry_url)
 logincookie = login(login_url, user='myuser', password='secret')
 ```
+(notice that we use user instead of username because the login form has slightly different naming than the form used by default in Devilry)
 
 ### Load APIs
 
-``restful_factory.make(...)`` returns as Python-wrapper for the [Official API documentation for the RESTful API]([Official API documentation for the RESTful API](http://devilry.org/devilry-django/dev/public_restful_api.html). In this example we load the API for AssignmentGroup for student, examiner and administrator.
+``restful_factory.make(...)`` returns as Python-wrapper for the [Official API documentation for the RESTful API](http://devilry.org/devilry-django/dev/public_restful_api.html). In this example we load the API for AssignmentGroup for student, examiner and administrator.
 
 ### Use the APIs
 
@@ -60,4 +61,6 @@ We only show how to perform search in this example.
 
 ## More examples
 
-Please see the [examples directory](https://github.com/devilry/devilry-django/tree/master/devilryrestfullib/examples) in the devilryrestfullib/ source code for examples with more complex queries and examples on how to _create_, _update_ and _delete_. Subject administrators are likely to be interested in ``periodstats.py``, which show how to gather information about all students on every assignment in a period.
+Please see the [examples directory](https://github.com/devilry/devilry-django/tree/master/devilryrestfullib/examples) in the _devilryrestfullib_ source code for examples with more complex queries and examples on how to _create_, _update_ and _delete_. 
+
+Subject administrators are likely to be interested in ``periodstats.py``, which show how to gather information about all students on every assignment in a period.
