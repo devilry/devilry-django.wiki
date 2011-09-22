@@ -52,7 +52,7 @@ logincookie = login(login_url, user='myuser', password='secret')
 
 ### Load APIs
 
-``restful_factory.make(...)`` returns as Python-wrapper for the [Official API documentation for the RESTful API](http://devilry.org/devilry-django/dev/public_restful_api.html). In this example we load the API for AssignmentGroup for student, examiner and administrator.
+``restful_factory.make(...)`` returns a Python-wrapper for the [Official API documentation for the RESTful API](http://devilry.org/devilry-django/dev/public_restful_api.html). In this example we load the API for AssignmentGroup for student, examiner and administrator.
 
 ### Use the APIs
 
