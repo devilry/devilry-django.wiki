@@ -36,7 +36,7 @@ print AdministratorSimplifiedAssignmentGroup.search(logincookie, query='superman
 # This filter searches for any AssignmentGroup within the period fall2011
 # within the duck1080 subject.
 print AdministratorSimplifiedAssignmentGroup.search(logincookie,
-                                                    filters=[{'field':'parentnode__short_name', 'comp':'exact', 'value':'duck1080'},
+                                                    filters=[{'field':'parentnode__parentnode__parentnode__short_name', 'comp':'exact', 'value':'duck1080'},
                                                              {'field':'parentnode__parentnode__short_name', 'comp':'exact', 'value':'fall2011'}])
 ```
 
