@@ -1,12 +1,6 @@
+* [[Official RESTful Python bindings]].
 * [[Custom RESTful client library tips]] -- if you want to create your own client library.
 * [Official API documentation for the RESTful API](http://devilry.org/devilry-django/dev/).
-
-
-## Client libraries
-
-### Official Python bindings
-
-See [[Official RESTful Python bindings]].
 
 
 ### Other
