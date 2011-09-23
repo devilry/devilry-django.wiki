@@ -1,5 +1,5 @@
 ## Introduction
-This is a guide for examiners who want to give the same feedback to multiple [[AssignmentGroup]]s at once or for examiners giving feedback to assignments where Devilry is only used to register results(not for deliveries).
+This is a guide for examiners who want to give the same feedback to multiple [[AssignmentGroup]]s at once and for examiners giving feedback to assignments where Devilry is only used to register results(not for deliveries).
 
 ## Choose the examiner interface
 
