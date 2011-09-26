@@ -5,8 +5,8 @@ NOTE: This overview covers everything neededed by new **core** developers. If yo
 * [Learn basic GIT](http://help.github.com/)
     * When you get an overview of git, read [[How to contribute code to Devilry]]
 * Play with Devilry:
-  * [Read the devilry docs](http://devilry.org)
   * Devilry is a set of Django applications, so all you really need is the [Django](https://www.djangoproject.com/) docs.
+  * [Look up stuff in the devilry docs](http://devilry.org)
  
 ## Additional useful knowledge
 
