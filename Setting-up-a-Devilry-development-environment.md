@@ -37,6 +37,10 @@ Visit http://localhost:8000 in a browser. Log in as user:_grandma_ password:_tes
 
 ``bin/django_dev.py`` is just a wrapper for ``manage.py``. All the wrapper does is to add all the local dependencies to you ``PYTHONPATH``.
 
+## Where is settings.py??
+
+``devilry/projects/dev/settings.py``. We have not managed to decouple all our tools from this directory into ``devenv``, so for now, you have to live with this ugly layout.
+
 ## Next steps
 
 First, [[Create test data using devilryadmin]], and then start the development server using:
