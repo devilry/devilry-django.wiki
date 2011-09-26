@@ -1,4 +1,4 @@
-1. Fork the devilry sourcecode using the fork-button on github.
+1. Fork the [devilry sourcecode](https://github.com/devilry/devilry-django) using the fork-button on github. Github has a [nice guide](http://help.github.com/fork-a-repo/).
 2. Make changes to your fork
 3. Make sure you fork is fully merged with the devilry sourcecode.
 4. Send a pull request to one of the [[developers]] using the pull request button
