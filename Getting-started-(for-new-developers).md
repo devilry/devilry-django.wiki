@@ -2,8 +2,14 @@ NOTE: This overview covers everything neededed by new **core** developers. If yo
 
 * [Learn Python](http://docs.python.org/tutorial/index.html)
 * [Learn Django](https://docs.djangoproject.com/en/dev/intro/tutorial01/) You can skip the parts about Djangos admin site, since it's not used in Devilry.
-* Additional Django knowledge that you need to understand Devilry:
-    * [Testing](https://docs.djangoproject.com/en/1.3/topics/testing/)
+* [Learn basic GIT](http://help.github.com/)
+    * When you get an overview of git, read [[How to contribute code to Devilry]]
+* Play with Devilry:
+  * [Read the devilry docs](http://devilry.org)
+  * Devilry is a set of Django applications, so all you really need is the [Django docs]
+ 
+## Additional useful knowledge
+
 * Learn about RESTful web (TODO: links and how to integrate with Django).
     *  Read http://tomayko.com/writings/rest-to-my-wife
 * Learn web standards (HTML, CSS, JavaScript):
@@ -11,9 +17,6 @@ NOTE: This overview covers everything neededed by new **core** developers. If yo
   * [W3C](http://www.w3.org/) is the community that develops standards for the web.
   * The [Mozilla JavaScript page](https://developer.mozilla.org/en/JavaScript) has good language reference.
   * [A list apart](http://www.alistapart.com/) has many good guides.
-* Play with Devilry:
-  * [Fork the Devilry source code](https://github.com/devilry/devilry-django)
-  * [Read the devilry API docs](http://devilry.github.com/devilry-django/dev/)
-  * Devilry is a set of Django applications, so all you really need is the [Django docs](https://docs.djangoproject.com/en/dev/).
+(https://docs.djangoproject.com/en/dev/).
   * [[Setting up a Devilry development environment]]
   * [[How the devilry source is organized]]
