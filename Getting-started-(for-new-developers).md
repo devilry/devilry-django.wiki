@@ -1,3 +1,5 @@
+NOTE: This overview covers everything neededed by new **core** developers. If you just want to create an addon, you may not need to learn about RESTful web or all the web standards.
+
 * [Learn Python](http://docs.python.org/tutorial/index.html)
 * [Learn Django](https://docs.djangoproject.com/en/dev/intro/tutorial01/) You can skip the parts about Djangos admin site, since it's not used in Devilry.
 * Additional Django knowledge that you need to understand Devilry:
