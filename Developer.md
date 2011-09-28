@@ -12,7 +12,7 @@
 
 ## Communicating with Devilry from any programming language
 
-[[RESTful web service API - community docs]]
+[[Write programs/scripts that integrate with Devilry]]
 
 
 ## Web tech (HTML,CSS,JavaScript,...)
