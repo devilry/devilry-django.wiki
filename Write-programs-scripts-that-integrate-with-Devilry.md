@@ -10,3 +10,10 @@
 We currently have no bindings for other programming languages than Python. However the only thing _your_ programming language needs to be able to do is to handle cookies, SSL and HTTP. We are working on a Java client library.
 
 _Please add a link to your own client libraries here_
+
+
+## I have a cool/useful script that I want to share!
+
+If it is a simple script, you can just paste it into a wiki page, and add a link to the page in the list below. Larger projects can just add a download link to the list.
+
+* _link to my cool Devilry script here_
