@@ -1,7 +1,7 @@
 ## Examiners
 
-* [[Examiners getting started]] is a tutorial for new examiners.
-* [[How to add feedback to many students/groups at once]]. This is also a guide for adding feedback to assignments only using Devilry to register results (not for deliveries).
+* **[[Examiners getting started]]** is a tutorial for new examiners on _electronic deliveries_.
+* **[[How to examine in bulk OR correct non-electronic deliveries]]**. This is also a guide for adding feedback to assignments only using Devilry to register results (not for deliveries).
 * [[How to create a new deadline]]. What to do when students are sick, or when you need to move the deadline of an assignment.
 * [[Advanced search]]. How to find _needles in a haystack_ using the _search for anything_ field.
 
