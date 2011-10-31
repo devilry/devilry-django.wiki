@@ -36,7 +36,7 @@ This will open a window where you simply click _Create groups_ if you want one g
 
 ## Add examiners
 
-Now the only thing left to do is to import examiners. Examiners are the ones who register results for each student. To set examiners, first mark all the [[AssignmentGroup]]s in your list by checking the boxes next to them.
+Now the only thing left to do is to import examiners. Examiners are the ones who register results for each student. To set examiners, first mark all the [[AssignmentGroup]]s in your list by checking the boxes next to them. Use the uppermost checkbox to select all.
 
 ![Screenshot](images/administrator-non-electronic-mark-students.png)
 
