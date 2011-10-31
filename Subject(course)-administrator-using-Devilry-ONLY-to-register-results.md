@@ -14,7 +14,7 @@ To create an assignment, click the button named _Assignment_. Here you need to e
 
 ## Select non-electronic deliveries
 
-![Screenshot](images/administrator-non-electronic-create-assignment.pgn)
+![Screenshot](images/administrator-non-electronic-create-assignment.png)
 
 If you only use Devilry to give feedback, but students deliver through an alternative channel, remember to select _non-electronic_ in the field labled _how students add deliveries_. This can also be used if the students deliver through an alternative electronic system such as email.
 
