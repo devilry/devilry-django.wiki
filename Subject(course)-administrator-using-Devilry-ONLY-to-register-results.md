@@ -37,16 +37,17 @@ This will open a window where you simply click _Create groups_ if you want one g
 ## Add examiners
 
 Now the only thing left to do is to import examiners! To do this, first mark all the [[AssignmentGroup]]s in your list by checking the boxes next to them.
+
 ![Screenshot](images/administrator-non-electronic-mark-students.png)
 
-Then click on the button labled _Set examiners_, and then on _add_. 
+Then click the button labled _Set examiners_, and then click the button labled _add_. 
+
 ![Screenshot](images/administrator-non-electronic-add-examiners.png)
 
-In the window that opens you can now simply click _Import from FS_, and then click _Save_.
+In the window that opens you can now simply click _Import examiners registered in FS_, and then click _Save_.
+
 ![Screenshot](images/administrator-non-electronic-import-examiners.png)
 
 ## Multiple Assignments
 
-Now that you've added everything on one assignment, adding another one should be easy. Just repeat the steps in this guide, or use the menu-options _Import from another assignment_ in the _Manage assignment groups_ view.
-
- 
+To add multiple assignments in one Subject, simply repeat the steps in this guide. 
