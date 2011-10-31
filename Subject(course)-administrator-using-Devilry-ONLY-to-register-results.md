@@ -47,6 +47,6 @@ Then click the button labled _Set examiners_, and then choose one of the followi
 
 ![Screenshot](images/administrator-non-electronic-add-examiners.png)
 
-## Multiple Assignments
+## More assignments?
 
-To add multiple assignments in one Subject, simply repeat the steps in this guide. 
+To add more assignments, simply repeat the steps in this guide.
