@@ -28,7 +28,7 @@ For students to be able to add deliveries to an assignment they have to be in an
 
 ![Screenshot](images/administrator-non-electronic-manage-assignmentgroup.png)
 
-You can now click on _Create groups_, and _One group for each student registered in FS (Felles Studentsystem)_ to create one [[AssignmentGroup]] for each student, making it possible for the students to add deliveries to the Assignment.
+You can now click on _Create groups_, and _One group for each student registered in ..._ to create one [[AssignmentGroup]] for each student, making it possible for the students to add deliveries to the Assignment.
 
 ![Screenshot](images/administrator-non-electronic-import-students.png)
 
