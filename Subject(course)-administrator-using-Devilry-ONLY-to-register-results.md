@@ -36,11 +36,14 @@ This will open a window where you simply click _Create groups_ if you want one g
 
 ## Add examiners
 
-Now the only thing left to do is to import examiners! To do this, first mark all the [[AssignmentGroup]]s in your list by checking the boxes next to them.
+Now the only thing left to do is to import examiners. Examiners are the ones who register results for each student. To set examiners, first mark all the [[AssignmentGroup]]s in your list by checking the boxes next to them.
 
 ![Screenshot](images/administrator-non-electronic-mark-students.png)
 
-Then click the button labled _Set examiners_, and then click the button labled _add_. 
+Then click the button labled _Set examiners_, and then choose one of the following buttons:
+
+- Click the button labled _add_ to add one or more examiners on all of the selected [[AssignmentGroup]]s.
+- Use _Match tagged examiners to equally tagged groups_ to set examiners as suggested by your institute administration.
 
 ![Screenshot](images/administrator-non-electronic-add-examiners.png)
 
