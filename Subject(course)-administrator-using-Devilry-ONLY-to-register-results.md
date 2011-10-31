@@ -40,7 +40,7 @@ Now the only thing left to do is to import examiners. Examiners are the ones who
 
 ![Screenshot](images/administrator-non-electronic-mark-students.png)
 
-Then click the button labled _Set examiners_, and then choose one of the following buttons:
+Then click the button labled _Set examiners_, and choose one of the following buttons:
 
 - Click the button labled _add_ to add one or more examiners on all of the selected [[AssignmentGroup]]s.
 - Use _Match tagged examiners to equally tagged groups_ to set examiners as suggested by your institute administration.
