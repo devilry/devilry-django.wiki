@@ -47,10 +47,6 @@ Then click the button labled _Set examiners_, and then choose one of the followi
 
 ![Screenshot](images/administrator-non-electronic-add-examiners.png)
 
-In the window that opens you can now simply click _Import examiners registered in FS_, and then click _Save_.
-
-![Screenshot](images/administrator-non-electronic-import-examiners.png)
-
 ## Multiple Assignments
 
 To add multiple assignments in one Subject, simply repeat the steps in this guide. 
