@@ -50,3 +50,7 @@ Then click the button labled _Set examiners_, and choose one of the following bu
 ## More assignments?
 
 To add more assignments, simply repeat the steps in this guide.
+
+## Final exams
+
+At the end of the period(semester) you will probably want to take a look at the guide to [[Register the students that qualify for final exams]]

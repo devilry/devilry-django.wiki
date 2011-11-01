@@ -4,6 +4,7 @@ Administrator usually administer one or more Subjects/courses, however devilry i
 - **[[Subject(course) administrator using Devilry for electronic Deliveries]]** - How to manage a subject/course using Devilry for electronic deliveries.
 - **[[Subject(course) administrator using Devilry ONLY to register results]]** - How to manage a subject/course where Devilry is being used simply to register results.
 - **[[Node administrator getting started]]** - Node administrators manage _many_ subjects/courses, typically an institute or a faculty.
+- [[Register the students that qualify for final exams]]
 - [[How to find a Node or a Subject]]
 - [[How to get an overview of all active periods within a Node]]
 
