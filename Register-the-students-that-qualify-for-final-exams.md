@@ -24,7 +24,7 @@ In the drop down you simply select how you want to filter the students for final
 ![Screenshot](images/administrator-qualifiedlist-criteria.png)
 
 ## Set criteria
-After choosing a filter you set the criteria in the filter, in this case the minimum number of points needed to qualify. Then you click the button labled _Show matching students_ to see which students match the criteria, and the button labled _Save_ to save the results. You will get a popup asking if you want to save, click _yes_.
+After choosing a filter, click _Save_ to label all students with one of: _qualified-for-exam_ or _not-qualified-for-exam_. You will get a popup asking if you want to save, click _yes_.
 
 ![Screenshot](images/administrator-qualifiedlist-settings.png)
 
