@@ -1,4 +1,4 @@
-As of now, finding Nodes or Subjects is a bit un-intuitive. We will make this better when we have time to make a custom interface for administrators with access to huge parts of a Devilry instance. In the meantime, we provide this guide.
+Currently, finding Nodes or Subjects is a bit un-intuitive. We will make this better when we have time to make a custom interface for administrators with access to huge parts of a Devilry instance. In the meantime, we provide this guide.
 
 ## 1 - Choose the administrator interface
 To enter the _administrator_ interface, select the _administrator_ tab once you are logged in.
