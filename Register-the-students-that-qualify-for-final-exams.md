@@ -24,11 +24,11 @@ In the drop down you simply select how you want to filter the students for final
 ![Screenshot](images/administrator-qualifiedlist-criteria.png)
 
 ## Set criteria
-After choosing a filter, click _Save_ to label all students with one of: _qualified-for-exam_ or _not-qualified-for-exam_. You will get a popup asking if you want to save, click _yes_.
+After choosing a filter, click _Save_ to label all students with one of: _qualified-for-exam_ or _not-qualifies-for-exam_. You will get a popup asking if you want to save, click _yes_.
 
 ![Screenshot](images/administrator-qualifiedlist-settings.png)
 
 ## Final result
-After clicking _Save_ the page will reload and you will se a list of all students clearly labled as either _qualified-for-exam_ or _unqualified-for-exam_. These results are now ready for export to other systems.
+After clicking _Save_ the page will reload and you will se a list of all students clearly labled as either _qualifies-for-exam_ or _unqualified-for-exam_. These results are now ready for export to other systems.
 
 ![Screenshot](images/administrator-qualifiedlist-result.png)
