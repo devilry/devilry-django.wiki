@@ -14,12 +14,12 @@ In the Subject-view you click on the button labled _Overview of all students_.
 ![Screenshot](images/administrator-qualifiedlist-overview.png)
 
 ## Overview
-The overview is a list of all students, and on the right side you can set criterias for which the students will be filtered for final exams.
+The overview is a list of all students, and on the right side you can set criterias for how the students will be filtered for final exams.
 
 ![Screenshot](images/administrator-qualifiedlist-selection.png)
 
 ## Choose filter
-In the drop down you simply select how you want to filter the students for final exams. In this guide we use a course where students need a minimal number of total points to qualify.
+In the drop down you simply select how you want to filter the students for final exams. In this guide we use a course where students need a minimum number of total points to qualify.
 
 ![Screenshot](images/administrator-qualifiedlist-criteria.png)
 
@@ -29,6 +29,6 @@ After choosing a filter you set the criteria in the filter, in this case the min
 ![Screenshot](images/administrator-qualifiedlist-settings.png)
 
 ## Final result
-After clicking _Save_ the page will reload and you will se a list of all students clearly labled as either _qualified-for-exam_ or _unqualified-for-exam_.
+After clicking _Save_ the page will reload and you will se a list of all students clearly labled as either _qualified-for-exam_ or _unqualified-for-exam_. These results are now ready for export to other systems.
 
 ![Screenshot](images/administrator-qualifiedlist-result.png)
