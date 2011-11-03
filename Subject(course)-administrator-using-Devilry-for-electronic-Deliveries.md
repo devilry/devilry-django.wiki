@@ -54,6 +54,6 @@ Do this by marking all the students (groups) that should be given an examiner an
 * _Match tagged examiners to equally tagged groups_: Typically used to set examiners as they are registered in another system that is synced with Devilry. For Norwegian universities, students and examiners are typically tagged with their classes/groups from _Felles Studentsystem_. If your System-administrator has tagged examiners and [[AssignmentGroup]]s (you see the tags of groups in parenthesis when you import groups), this option sets equally tagged examiners to these groups.
 
 
-## Final exams
+## Who qualifies for final exams?
 
 At the end of the period(semester) you will probably want to take a look at the guide to [[Register the students that qualify for final exams]]
