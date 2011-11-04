@@ -14,9 +14,7 @@ On the examiner _dashboard_, assignments where you are examiners are listed orde
 
 ![Screenshot](images/examiner-select-from-todo-2.png)
 
-When you choose an assignment on the _dashboard_, you enter a view where your to-do list is in the center. Choose an [[AssignmentGroup]] that you want to give feedback to.
-
-The to-do list only shows the [[AssignmentGroup]]s that have not yet been corrected. To get a list of all the open and closed assignment groups, click the _Complete overview of students_ button.
+When you choose an assignment on the _dashboard_, you enter a view where your to-do list is in the center. Choose an [[AssignmentGroup]] that you want to give feedback to. See the help-text in the right hand column for more help.
 
 ## Correct the delivery
 After choosing an assignment from the to-do list, you enter a view with complete overview of the chosen assignment group. 
