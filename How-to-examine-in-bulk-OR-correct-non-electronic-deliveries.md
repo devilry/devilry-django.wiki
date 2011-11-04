@@ -13,13 +13,10 @@ As an examiner you can give feedback to the [[AssignmentGroup]]s where you are r
 
 On the examiner _dashboard_, assignments where you are examiners are listed ordered by publishing time in descending order. Choose an assignment from this list to get start giving feedback on that assignment.
 
-## The to-do list
+## Students overview
 
-![Screenshot](images/manage-assignmentgroups.png)
+![Screenshot](images/examiner-manage-assignmentgroups-nonelectronic.png)
 
-When you enter the to-do list you click on _Manage assignment groups (students)_ to open a list of all the assignmentgroups where you are registered as an examiner.
+When you enter the examiner interfance, you see an overview of all students on that assignment. Choose one or more students/groups and click _Give feedback to selected_. A window containing the _grade editor_ is shown. Click the _Help_ button in the lower left corner of the _grade editor_ for more help.
 
-## Create feedback
-![Screenshot](images/manage-assignmentgroups-marked-groups.png)
-
-In the list you simply mark the groups you want to give feedback to, and click _Give feedback to selected_. A window containing the _grade editor_ is shown. Click the _Help_ button in the lower left corner of the _grade editor_ for more help.
+_Tip:_ You can right-click and get access to everything in the toolbar.
