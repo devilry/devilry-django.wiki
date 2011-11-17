@@ -10,7 +10,7 @@ First, open the Node you are interested in as described in [[How to find a Node 
 ## 3 - Use the view
 The overview of active periods within a Node has several useful features (more below the image).
 
-![Overview of the view](images/administrator-overview-of-periods.png)
+![Overview of the view](images/updated/send-mail.PNG)
 
 ### Click rows in the table
 You can click a row in the table to open a period in a new browser window. In the period-window, you can choose _overview of all students_ to see a detailed listing of all students on the period.
