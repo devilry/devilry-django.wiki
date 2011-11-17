@@ -5,7 +5,7 @@ First, open the Node you are interested in as described in [[How to find a Node 
 
 ## 2 - Click the active periods/semesters button
 
-![Click the active periods/semesters button](images/administrator-highlight-active-periods-button.png)
+![Click the active periods/semesters button](images/updated/view-active periods.PNG)
 
 ## 3 - Use the view
 The overview of active periods within a Node has several useful features (more below the image).
