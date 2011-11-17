@@ -9,7 +9,7 @@ On the left side in the administrators dashboard there is a list of _Active peri
 ![Screenshot](images/administrator-qualifiedlist-dash.png)
 
 ## Subject
-In the Subject-view you click on the button labled _Overview of all students_.
+Click on the button labeled _Students_.
 
 ![Screenshot](images/updated/view-students.PNG)
 
