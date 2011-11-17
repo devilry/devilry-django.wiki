@@ -13,6 +13,11 @@ Click on the button labeled _Students_.
 
 ![Screenshot](images/updated/view-students.PNG)
 
+## Label Menu
+Make sure to expand the label navigation menu.
+
+![Screenshot](images/updated/label-expansion.PNG)
+
 ## Overview
 The overview is a list of all students, and on the right side you can set criterias for how the students will be filtered for final exams.
 
