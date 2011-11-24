@@ -5,7 +5,7 @@ First, open the Node you are interested in as described in [[How to find a Node 
 
 ## Choose the correct tab
 
-![Overview of the view](images/updated/send-mail.PNG)
+![Overview of the view](images/updated/send-mail.png)
 
 ## Usage
 
