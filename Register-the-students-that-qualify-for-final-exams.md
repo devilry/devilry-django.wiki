@@ -9,12 +9,12 @@ Open the _Students_-tab. You are presented with an overview of all students. On 
 ![Screenshot](images/administrator-qualifiedlist-selection.png)
 
 ## Choose criteria
-In the drop down you simply select your criteria for qualification for final exams.
+In the drop down you select your criteria for qualification for final exams. See [[Register the students that qualify for final exams manually]] if you have no assignments.
 
 ![Screenshot](images/administrator-qualifiedlist-how.png)
 
-## Set criteria
-After choosing a filter, click _Save_ to label all students with one of: _qualified-for-exam_ or _not-qualifies-for-exam_. You will get a popup asking if you want to save, click _yes_.
+## Save
+After choosing a criteria, click _Save_ to label all students with one of: _qualified-for-exam_ or _not-qualifies-for-exam_. 
 
 ![Screenshot](images/administrator-qualifiedlist-save.png)
 
