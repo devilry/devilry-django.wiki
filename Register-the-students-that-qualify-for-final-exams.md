@@ -9,9 +9,14 @@ On the left side in the administrators dashboard there is a list of _Active peri
 ![Screenshot](images/administrator-qualifiedlist-dash.png)
 
 ## Subject
-In the Subject-view you click on the button labled _Overview of all students_.
+Click on the button labeled _Students_.
 
-![Screenshot](images/administrator-qualifiedlist-overview.png)
+![Screenshot](images/updated/view-students.PNG)
+
+## Label Menu
+Make sure to expand the label navigation menu.
+
+![Screenshot](images/updated/label-expansion.PNG)
 
 ## Overview
 The overview is a list of all students, and on the right side you can set criterias for how the students will be filtered for final exams.
