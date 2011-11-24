@@ -24,19 +24,15 @@ The default grade-editor in Devilry is called _Approved_ and it offers examiners
 
 ## Add students
 
-For students to be able to add deliveries to an assignment they have to be in an [[AssignmentGroup]]. To add students to [[AssignmentGroup]]s click the button labeled _Manage assignment groups (students)_.
-
-You can now click on _Add students_, and _One group for each student registered in ..._ to create one [[AssignmentGroup]] for each student, making it possible for the students to add deliveries to the Assignment.
+For students to be able to add deliveries to an assignment they have to be in an [[AssignmentGroup]]. Choose the _students_ tab, and click on the _Add students_ button.
 
 ![Screenshot](images/administrator-create-groups.png)
 
-This will open a window where you simply click _Create groups_ if you want one group for each student, or you can follow the instructions on-screen to make modifications.
-
 ## Add examiners
 
-Now the only thing left to do is to import examiners. Examiners are the ones who register results for each student. To set examiners, first mark all the [[AssignmentGroup]]s in your list by checking the boxes next to them. Use the uppermost checkbox to select all.
+Now the only thing left to do is to import examiners. Examiners are the ones who register results for each student. Set yourself as examiner if you are planning to register results. To set examiners, first mark all the students that you want to assignment an examiner to. Use the uppermost checkbox to select all.
 
-Then click the button labled _Set examiners_, and choose one of the following buttons:
+Then click the button labled _Set examiners_. The most common choices are:
 
 - Click the button labled _add_ to add one or more examiners on all of the selected [[AssignmentGroup]]s.
 - Use _Match tagged examiners to equally tagged groups_ to set examiners as suggested by your institute administration.
