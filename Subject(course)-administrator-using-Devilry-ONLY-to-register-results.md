@@ -24,13 +24,11 @@ The default grade-editor in Devilry is called _Approved_ and it offers examiners
 
 ## Add students
 
-For students to be able to add deliveries to an assignment they have to be in an [[AssignmentGroup]]. To add students to [[AssignmentGroup]]s click the button labled _Manage assignment groups (students)_.
+For students to be able to add deliveries to an assignment they have to be in an [[AssignmentGroup]]. To add students to [[AssignmentGroup]]s click the button labeled _Manage assignment groups (students)_.
 
-![Screenshot](images/administrator-non-electronic-manage-assignmentgroup.png)
+You can now click on _Add students_, and _One group for each student registered in ..._ to create one [[AssignmentGroup]] for each student, making it possible for the students to add deliveries to the Assignment.
 
-You can now click on _Create groups_, and _One group for each student registered in ..._ to create one [[AssignmentGroup]] for each student, making it possible for the students to add deliveries to the Assignment.
-
-![Screenshot](images/administrator-non-electronic-import-students.png)
+![Screenshot](images/administrator-create-groups.png)
 
 This will open a window where you simply click _Create groups_ if you want one group for each student, or you can follow the instructions on-screen to make modifications.
 
@@ -38,14 +36,12 @@ This will open a window where you simply click _Create groups_ if you want one g
 
 Now the only thing left to do is to import examiners. Examiners are the ones who register results for each student. To set examiners, first mark all the [[AssignmentGroup]]s in your list by checking the boxes next to them. Use the uppermost checkbox to select all.
 
-![Screenshot](images/administrator-non-electronic-mark-students.png)
-
 Then click the button labled _Set examiners_, and choose one of the following buttons:
 
 - Click the button labled _add_ to add one or more examiners on all of the selected [[AssignmentGroup]]s.
 - Use _Match tagged examiners to equally tagged groups_ to set examiners as suggested by your institute administration.
 
-![Screenshot](images/administrator-non-electronic-add-examiners.png)
+![Screenshot](images/administrator-select-set-examiners.png)
 
 ## More assignments?
 
