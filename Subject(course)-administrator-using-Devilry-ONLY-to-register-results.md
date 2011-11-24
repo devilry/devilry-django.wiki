@@ -30,12 +30,7 @@ For students to be able to add deliveries to an assignment they have to be in an
 
 ## Add examiners
 
-Now the only thing left to do is to import examiners. Examiners are the ones who register results for each student. Set yourself as examiner if you are planning to register results. To set examiners, first mark all the students that you want to assignment an examiner to. Use the uppermost checkbox to select all.
-
-Then click the button labled _Set examiners_. The most common choices are:
-
-- Click the button labled _add_ to add one or more examiners on all of the selected [[AssignmentGroup]]s.
-- Use _Match tagged examiners to equally tagged groups_ to set examiners as suggested by your institute administration.
+Now the only thing left to do is to set examiners. Examiners are the ones who register results for each student. Set yourself as examiner if you are planning to register results. To set examiners, first mark all the students that you want to assignment an examiner to.
 
 ![Screenshot](images/administrator-select-set-examiners.png)
 
