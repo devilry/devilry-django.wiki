@@ -20,7 +20,7 @@ If you only use Devilry to give feedback, but students deliver through an altern
 
 ## Select a grade-editor
 
-The default grade-editor in Devilry is called _Approved_ and it offers examiners a choice between _approved_ and _not approved_ to grade a delivery. This gradeeditor is easy to use, and requires no configuration so unless you need more features we recommend using it.
+The default grade-editor in Devilry is called Approved and it offers examiners a choice between approved and not approved to grade a delivery. For more choices, see [[Select grade editor]].
 
 ## Add students
 
