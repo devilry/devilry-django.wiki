@@ -11,8 +11,7 @@ Administrator usually administer one or more Subjects/courses, however devilry i
 
 Node administrators manage _many_ subjects/courses, typically an institute or a faculty.
 
-- **[[Node administrator getting started]]**
-- [[How to get an overview of all active periods within a Node]]
+- [[How to get an overview of all active periods (semesters) within a Node]]
 
 ## How to solve common tasks
 * [[How to find a Node or a Subject]]
