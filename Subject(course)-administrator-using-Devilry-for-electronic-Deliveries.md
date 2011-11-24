@@ -12,20 +12,20 @@ In the _administrator_ tab, you can search for anything related to the subjects/
 
 To create an assignment, click the button named _Assignment_. Here you need to enter the name of the assignment and the period (semester) where this assignment belongs. The publishing time is when the students will be able to see the assignment.
 
-## Add students
-
-For students to be able to add deliveries to an assignment they have to be in an AssignmentGroup. Choose the students tab, and click on the Add students button.
-
-![Screenshot](images/administrator-create-groups.png)
-
-### Groups / student teamwork
-If students can or must work in groups you can create [[AssignmentGroup]]s containing multiple students. All the students on the [[AssignmentGroup]] will have permission to make deliveries and view the grade given by the examiner(s).
-
 
 ## Choose a grade Editor
 
 The default grade-editor in Devilry is called Approved and it offers examiners a choice between approved and not approved to grade a delivery. For more information, see [[Select grade editor]]
 
+
+## Add students
+
+For students to be able to add deliveries to an assignment they have to be in an [[AssignmentGroup]]. Choose the students tab, and click on the Add students button.
+
+![Screenshot](images/administrator-create-groups.png)
+
+### Groups / student teamwork
+If students can or must work in groups you can create [[AssignmentGroup]]s containing multiple students. All the students on the [[AssignmentGroup]] will have permission to make deliveries and view the grade given by the examiner(s).
 
 ## Set examiners
 
