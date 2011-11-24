@@ -24,16 +24,17 @@ The overview is a list of all students, and on the right side you can set criter
 ![Screenshot](images/administrator-qualifiedlist-selection.png)
 
 ## Choose filter
-In the drop down you simply select how you want to filter the students for final exams. In this guide we use a course where students need a minimum number of total points to qualify.
+In the drop down you simply select how you want to filter the students for final exams.
 
-![Screenshot](images/administrator-qualifiedlist-criteria.png)
+![Screenshot](images/administrator-qualifiedlist-how.png)
 
 ## Set criteria
 After choosing a filter, click _Save_ to label all students with one of: _qualified-for-exam_ or _not-qualifies-for-exam_. You will get a popup asking if you want to save, click _yes_.
 
-![Screenshot](images/administrator-qualifiedlist-settings.png)
+![Screenshot](images/administrator-qualifiedlist-save.png)
 
 ## Final result
-After clicking _Save_ the page will reload and you will se a list of all students clearly labled as either _qualifies-for-exam_ or _unqualified-for-exam_. These results are now ready for export to other systems.
+After clicking _Save_ the page will reload and you will se a list of all students clearly labled as either _qualifies-for-exam_ or _unqualified-for-exam_ in the _Labels_ column. These results are now ready for export to other systems.
 
-![Screenshot](images/administrator-qualifiedlist-result.png)
+## WARNING: Changing results afterwards
+If you find you have to change the status of any of the students, note that you have to re-save the filter. This list is not updated automatically when you change or add grades on individual assignments.
