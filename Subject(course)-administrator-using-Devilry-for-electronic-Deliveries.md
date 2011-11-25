@@ -15,7 +15,7 @@ To create an assignment, click the button named _Assignment_. Here you need to e
 
 ## Choose a grade Editor
 
-The default grade-editor in Devilry is called _Approved_. It offers examiners a choice between _approved_ and _not approved_ in addition to a feedback text. For more information, see [[Select grade editor]].
+The default grade-editor in Devilry is called _Approved_. It offers examiners a choice between _approved_ and _not approved_ in addition to an optional feedback text. For more information, see [[Select grade editor]].
 
 
 ## Add students
