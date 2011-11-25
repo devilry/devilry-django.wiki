@@ -22,4 +22,4 @@ After choosing a criteria, click _Save_ to label all students with one of: _qual
 After clicking _Save_ the page will reload and you will se a list of all students clearly labled as either _qualifies-for-exam_ or _unqualified-for-exam_ in the _Labels_ column. These results are now ready for export to other systems.
 
 ## WARNING: Changing results afterwards
-If you find you have to change the status of any of the students, note that you have to re-save the filter. This list is not updated automatically when you change or add grades on individual assignments.
+If you find you have to change the status of any of the students, note that you have to re-save. This list is not updated automatically when you change or add grades on individual assignments.
