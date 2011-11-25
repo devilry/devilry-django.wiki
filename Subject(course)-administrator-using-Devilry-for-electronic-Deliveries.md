@@ -29,7 +29,7 @@ If students can or must work in groups you can create [[AssignmentGroup]]s conta
 
 ## Set examiners
 
-Now the only thing left to do is to set examiners. Examiners are the ones who register results for each student. Set yourself as examiner if you are planning to register results. To set examiners, first mark all the students that you want to assign an examiner to.
+Examiners are the ones who register results for each student. Set yourself as examiner if you are planning to register results. To set examiners, first mark all the students that you want to assign an examiner to, and choose _Set examiners_.
 
 ![Screenshot](images/administrator-select-set-examiners.png)
 
