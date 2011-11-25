@@ -20,7 +20,8 @@ If you only use Devilry to give feedback, but students deliver through an altern
 
 ## Select a grade-editor
 
-The default grade-editor in Devilry is called _Approved_. It offers examiners a choice between _approved_ and _not approved_ in addition to a feedback text. For more information, see [[Select grade editor]].
+The default grade-editor in Devilry is called _Approved_. It offers examiners a choice between _approved_ and _not approved_ in addition to an optional feedback text. For more information, see [[Select grade editor]].
+
 
 ## Add students
 
@@ -30,7 +31,7 @@ For students to be able to add deliveries to an assignment they have to be in an
 
 ## Add examiners
 
-Now the only thing left to do is to set examiners. Examiners are the ones who register results for each student. Set yourself as examiner if you are planning to register results. To set examiners, first mark all the students that you want to assign an examiner to.
+Examiners are the ones who register results for each student. Set yourself as examiner if you are planning to register results. To set examiners, first mark all the students that you want to assign an examiner to, and choose _Set examiners_.
 
 ![Screenshot](images/administrator-select-set-examiners.png)
 
