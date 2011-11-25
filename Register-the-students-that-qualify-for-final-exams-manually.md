@@ -2,7 +2,7 @@ If your subject have no assignments, or if none of the criteria offered by Devil
 
 ## Choose the Manual filter
 
-![Screenshot](images/administrator-qualifiedlist-how.png)
+![Screenshot](images/administrator-qualifiedlist-how-manual.png)
 
 ## Select students
 
