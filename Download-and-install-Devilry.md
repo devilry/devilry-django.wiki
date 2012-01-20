@@ -1,3 +1,5 @@
+**Note:** If you are a developer, you should rather visit the [[Developer]] section of the wiki and follow the install instructions there. The install instructions on this page are made for system administrators looking to set up a production environment.
+
 # Requirements
 
 Devilry requires _python 2.6_, or a later version of _python 2_. Python 3 does not work with devilry at this time.
