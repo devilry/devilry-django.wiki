@@ -43,14 +43,6 @@ Open [production/settings/settings.py](https://github.com/devilry/devilry-django
 
 These settings can be overridden in production/settings/settings.py if necessary.
 
-## Check that everything works
-
-Run a test server with an in-memory database using:
-
-     ~$ bin/django_production.py testserver dev_grandma
-
-Visit http://localhost:8000 in a browser. Log in as user:_grandma_ password:_test_. If you need to try the testserver from another machine, add ``--addrport 0.0.0.0:8000`` to the command above.
-
 ## Static files
 
 Devilry is a collection of small application, each with their own static files. In a production environment, you want to serve these files from a single directory tree. Run:
@@ -58,6 +50,14 @@ Devilry is a collection of small application, each with their own static files. 
     ~$ bin/django_production.py collectstatic
     
 to gather all static files in the _devilry-static-files_ directory.
+
+## Check that everything works
+
+Run a test server with an in-memory database using:
+
+     ~$ bin/django_production.py testserver dev_grandma
+
+Visit http://localhost:8000 in a browser. Log in as user:_grandma_ password:_test_. If you need to try the testserver from another machine, add ``--addrport 0.0.0.0:8000`` to the command above.
 
 ## Host devilry using a webserver
 
