@@ -41,6 +41,12 @@ Visit http://localhost:8000 in a browser. Log in as user:_grandma_ password:_tes
 
 ``devilry/projects/dev/settings.py``. We have not managed to decouple all our tools from this directory into ``devenv``, so for now, you have to live with this ugly layout.
 
+## What about exception output and logs?
+
+``settings.py`` is configured to log to files in ``devilry/projects/dev/``. For example, you may view and track any changes to to exception output using::
+
+    tail -f devilry/projects/dev/exception.devilry.log
+
 ## Next steps
 
 First, [[Create test data using devilryadmin]], and then start the development server using:
