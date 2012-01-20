@@ -11,7 +11,7 @@ This guide works on windows as well. You will need a working [git](http://help.g
 
 ## Bootstrap buildout
 
-Devilry has several dependencies, most notably Django. Downloading a bunch of dependencies manually takes some work, so we use buildout to avoid such unnecessary work. We have a buildout config environment set up for developers in the ``devenv/`` subdirectory of the sources. Note for Windows devs: The command seems to spawn in the background. You will know that it is ready when the line ``Generated script ... bin\\buildout`` is printed.
+Devilry has several dependencies, most notably Django. Downloading a bunch of dependencies manually takes some work, so we use buildout to avoid such unnecessary work. We have a buildout config environment set up for developers in the ``devenv/`` subdirectory of the sources. Note for Windows devs: The command seems to spawn in the background. You will know that it is ready when the line ``Generated script ... bin/buildout`` is printed.
 
     $ cd devenv
     $ python ../bootstrap.py
