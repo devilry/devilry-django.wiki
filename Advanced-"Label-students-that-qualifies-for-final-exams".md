@@ -13,7 +13,7 @@ A rule has two sections:
 1. Must pass
 2. Must have points
 
-In both sections you create a list of assignments, and for _must have points_, you also specify a range of points. The list of assignments is actually a list of lists of assignments. Each entry can contain one or more assignments. When you specify multiple assignments on one _row_, you give students multiple alternative assignments that they can solve, and Devilry automatically selects the assignment with the best score.
+In both sections you create a list of assignments, and for _must have points_ you also specify a range of points. The list of assignments is actually a list of lists of assignments. Each entry can contain one or more assignments. When you specify multiple assignments on one _row_, you give students multiple alternative assignments that they can solve, and Devilry automatically selects the assignment with the best score.
 
 
 # A typical challenge that the Advanced filter can solve
