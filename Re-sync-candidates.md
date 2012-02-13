@@ -7,8 +7,7 @@ you have to sync these changes with the *CoreCandidate* table using:
 
     bin/django_production.py devilry_sync_candidates
 
-Why?
-####
+## Why?
 
 *CoreCandidate* double-stores ``full_name``, ``email`` and ``username`` (in ``identifier``) for non-anonymous assignments. For anonymous assignments, ``full_name`` and ``email`` fields are blank, and ``identifier`` is the candidate ID. This means that it is always safe to provide examiners with the data in  ``CoreCandidate``.
 
