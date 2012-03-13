@@ -1,8 +1,21 @@
-The official Python RESTful client library is in [devilryrestfullib/](https://github.com/devilry/devilry-django/tree/master/devilryrestfullib) in the devilry source code. This is a standalone library with no dependencies outside Python 2.6 or later. Install it using:
+The official Python RESTful client library is in the [devilryrestfullib repository](https://github.com/devilry/devilryrestfullib). This is a standalone library with no dependencies outside Python 2.6 or later.
+
+## Install the library
+
+The easiest method is to install it using:
 
     $ sudo easy_install devilryrestfullib
 
-(MISSING: windows install instructions)
+## Manual install
+
+### 1 - Download
+Download the _zip_ or clone the git repository from from the [repository page](https://github.com/devilry/devilryrestfullib).
+
+### 2 - Add to PYTHONPATH
+
+- Make sure the directory (containing examples/, setup.py, ...) is named ``devilryrestfullib``.
+- Put the library somewhere. E.g: ``~/pythonlibs/devilryrestfullib``.
+- Add the directory containing devilryrestfullib to the PYTHONPATH environment variable. E.g: ``export PYTHONPATH="~/pythonlibs/"``.
 
 
 ## A very simple example (explained in detail in the next section)
