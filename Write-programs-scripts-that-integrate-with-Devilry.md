@@ -1,8 +1,8 @@
 **Anything** you can do using the web-interface can be scripted using the RESTful web service API.
 
-* [[Official RESTful Python bindings]]. Getting started guide.
+* [Official RESTful Python bindings](https://github.com/devilry/devilryrestfullib/wiki)
 * [[Custom RESTful client library tips]] -- if you want to create your own client library.
-* [Official API documentation for the RESTful API](http://devilry.org/devilry-django/dev/).
+* [Official API documentation for the RESTful API](http://devilry.org/devilry-django/dev/)
 
 
 ## Other programming languages
