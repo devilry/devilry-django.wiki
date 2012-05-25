@@ -14,7 +14,7 @@ In the drop down you select your criteria for qualification for final exams. See
 ![Screenshot](images/administrator-qualifiedlist-how.png)
 
 ## Save
-After choosing a criteria, click _Save_ to label all students with one of: _qualified-for-exam_ or _not-qualifies-for-exam_. 
+After choosing a criteria, click _Save_ to label all students with one of: _qualified-for-exam_ or _not-qualified-for-exam_. 
 
 ![Screenshot](images/administrator-qualifiedlist-save.png)
 
