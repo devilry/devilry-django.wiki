@@ -1,4 +1,4 @@
-We sometimes have a demo running to make Devilry available to beta-testers. This wiki page is used to inform testers of how the demo works, and where it is located.
+We sometimes have a demo running to make Devilry available to beta-testers. This wiki page is used to get the testers started with the demo.
 
 ## Test database
 The test database is generated using our autodb script, which you can read more about [here](https://github.com/devilry/devilry-django/blob/master/src/devilry/devilry/apps/developertools/management/commands/dev_autodb.readme.md).
