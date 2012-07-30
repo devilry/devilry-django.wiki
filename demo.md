@@ -19,3 +19,6 @@ http://ec2-79-125-30-153.eu-west-1.compute.amazonaws.com:3000/superadmin/
 
 ## What can I do with the demo?
 Feel free to do whatever you want. We can easily reset the demo if things get really messed up.
+
+## Email
+Email sending do not work with the demo.
