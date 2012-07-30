@@ -24,4 +24,4 @@ Feel free to do whatever you want. We can easily reset the demo if things get re
 Email sending do not work with the demo.
 
 ## The demo is sloooow
-We are using an Amazon Web Services EC2 micro instance. They are cheap, but slow.
+We use an Amazon Web Services EC2 micro instance. It is cheap, but slow.
