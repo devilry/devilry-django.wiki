@@ -6,16 +6,16 @@ The test database is generated using our autodb script, which you can read more 
 ## Demo url
 http://ec2-79-125-30-153.eu-west-1.compute.amazonaws.com:3000/
 
-Login as:
-
-    user: grandma
-    password: test
+- For a superuser, login as ``grandma``.
+- For a user that is student, examiner and admin, login as ``thor``.
+- For an examiner, login as ``donald`` or ``scrooge``.
+- For bad student, login as ``johnsmith``.
+- For a medium student, login as ``dewey``.
+- For a good student, login as ``odin``.
+- For a node admin, login as ``duckburghadmin`` or ``ifiadmin``.
 
 All users in the demo have ``test`` as password. You can find more users using the superadmin panel.
 
-## Superadmin panel url
-The superadmin panel is not available via the normal UI. You can access it here:
-http://ec2-79-125-30-153.eu-west-1.compute.amazonaws.com:3000/superadmin/
 
 ## What can I do with the demo?
 Feel free to do whatever you want. We can easily reset the demo if things get really messed up.
