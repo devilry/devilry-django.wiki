@@ -8,10 +8,14 @@ http://ec2-79-125-30-153.eu-west-1.compute.amazonaws.com:3000/
 
 
 ## Users
-Refer to the [demo database readme](https://github.com/devilry/devilry-django/blob/master/src/devilry/devilry/apps/developertools/management/commands/dev_autodb.readme.md) for the users available in the demo.
+The password of all users in the demo is ``test``. We recommend that you try the demo with these users:
 
-All users in the demo have ``test`` as password. You can browse users using the superadmin panel.
+- ``dewey`` (student)
+- ``thor`` (student, examiner and admin)
+- ``donald`` (examiner)
+- ``grandma`` (superuser)
 
+Refer to the [demo database readme](https://github.com/devilry/devilry-django/blob/master/src/devilry/devilry/apps/developertools/management/commands/dev_autodb.readme.md) for the users available in the demo. You can browse users using the superadmin panel.
 
 ## What can I do with the demo?
 Feel free to do whatever you want. We can easily reset the demo if things get really messed up.
