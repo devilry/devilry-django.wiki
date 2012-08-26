@@ -7,5 +7,7 @@ You can speed up subsequent executions of ``bin/buildout`` by providing a global
 ## Next, add the following to ~/.buildout/default.cfg:
 
     [buildout]
-    eggs-directory = /home/you/.buildout/eggs
-    download-cache = /home/you/.buildout/dlcache
+    eggs-directory = /HOME/YOU/.buildout/eggs
+    download-cache = /HOME/YOU/.buildout/dlcache
+   
+Then replace **/HOME/YOU** with the path to your home directory. On Linux, this is normally ``/home/USERNAME``, and on Mac OSX, it is ``/Users/USERNAME``.
