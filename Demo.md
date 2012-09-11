@@ -14,7 +14,7 @@ Refer to the [demo database readme](https://github.com/devilry/devilry-django/bl
 http://ec2-79-125-30-153.eu-west-1.compute.amazonaws.com:3000/
 
 ## I suddenly get permission denied on everything
-This most likely means that a database reset has been made while you where logged in. Just refresh the page, and you should be asked to log in again (everything you have changed will be lost).
+This most likely means that a database reset has been performed while you where logged in. Just refresh the page, and you should be asked to log in again (everything you have changed will be lost).
 
 ## Current version
 The demo is currently running the development version of version 1.2, which is now in beta. Some features are still missing, and a few thing do not work. Track our progress towards 1.2 and 1.2.1 here: https://github.com/devilry/devilry-django/issues/milestones.
