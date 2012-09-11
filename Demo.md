@@ -8,7 +8,7 @@ The password of all users in the demo is ``test``. We recommend that you try the
 - ``donald`` (examiner)
 - ``grandma`` (superuser)
 
-Refer to the [demo database readme](https://github.com/devilry/devilry-django/blob/master/src/devilry/devilry/apps/developertools/management/commands/dev_autodb.readme.md) for the users available in the demo. You can browse users using the superuser panel (as ``grandma``).
+Read the [demo database readme](https://github.com/devilry/devilry-django/blob/master/src/devilry/devilry/apps/developertools/management/commands/dev_autodb.readme.md) for more info about the available users in the demo. You can browse users using the superuser panel (as ``grandma``).
 
 ## Demo url
 http://ec2-79-125-30-153.eu-west-1.compute.amazonaws.com:3000/
