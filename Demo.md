@@ -34,5 +34,8 @@ The demodatabase creates everything relative to the time when it is executed. Th
 ## The Norwegian translation does not work
 We will translate the UI as soon as we have tested it more. Translating text that is likely to change creates a lot of extra work. The release candidate(s) and the final release will be available in Norwegian Bokmaal and English.
 
+## Downloading files from the demo does not work!
+We do not upload files along with the demo database, so generated deliveries will not have files on disk. Files that you upload in a delivery should work.
+
 ## The demo is sloooow
 We use an Amazon Web Services EC2 micro instance. It is cheap, but slow.
