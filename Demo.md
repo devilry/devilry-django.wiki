@@ -4,7 +4,7 @@ We sometimes have a demo running to make Devilry available to beta-testers. This
 The password of all users in the demo is ``test``. We recommend that you try the demo with these users:
 
 - ``thor`` (student, examiner and subjectadmin) - Since the current beta is focused on the subject admin UI, this is probably the user you want to be using.
-- ``dewey`` (student)
+- ``dewey`` (student) - Use this instead of thor if you really want to view the student UI on a student with some deliveries and assignment.
 - ``donald`` (examiner)
 - ``grandma`` (superuser)
 
