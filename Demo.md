@@ -37,5 +37,9 @@ We will translate the UI as soon as we have tested it more. Translating text tha
 ## Downloading files from the demo does not work!
 We do not upload files along with the demo database, so generated deliveries will not have files on disk. Files that you upload in a delivery should work.
 
+## I want to try the OLD administrator interface
+The old administrator interface is still available. Just log in as an administrator, like ``thor``, and go to 
+http://ec2-79-125-30-153.eu-west-1.compute.amazonaws.com:3000/administrator/
+
 ## The demo is sloooow
 We use an Amazon Web Services EC2 micro instance. It is cheap, but slow.
