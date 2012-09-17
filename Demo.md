@@ -41,5 +41,7 @@ We do not upload files along with the demo database, so generated deliveries wil
 The old administrator interface is still available. Just log in as an administrator, like ``thor``, and go to 
 http://ec2-79-125-30-153.eu-west-1.compute.amazonaws.com:3000/administrator/
 
+Note that the old administrator interface will most likely be available in version 1.2 in case we have forgotten some use-case that the old interface supported. However, we will remove it soon, so let us know if you miss anything in the new user-interface (except the stuff already listed in the [1.2 milestone list](https://github.com/devilry/devilry-django/issues/milestones)).
+
 ## The demo is sloooow
 We use an Amazon Web Services EC2 micro instance. It is cheap, but slow.
