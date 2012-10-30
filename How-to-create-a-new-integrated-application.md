@@ -1,4 +1,4 @@
-When the installation is complete, there is a choice either to work on a part of the existing code base, or to create your own isolated application that can be merged into the code base once stable. If you go for the latter, and decide to call your application ``devilry_component``:
+When the installation is complete, there is a choice either to work on a part of the existing code base, or to create your own isolated application that can be merged into the code base once stable. If you go for the latter, and decide to call your application ``devilry_component`` do following:
 
 1. ``./src/``
 	1. Create the folder structure for your application (remember to replace the name):
