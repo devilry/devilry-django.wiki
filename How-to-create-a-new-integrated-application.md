@@ -81,3 +81,6 @@ urlpatterns = patterns('devilry_stats',
                 )
 
 ```
+
+
+Move onto developing your ReST API or the Ext.js part of the application in the ``static``-folder and don't forget to check the errors in the javascript console!
