@@ -1,6 +1,4 @@
-When you complete the installation, there is a choice either to work on a part of the existing code base, or to create your own isolated application that can be merged into the code base once stable.
-
-Let's assume you decide to call your application ``devilry_component``
+When the installation is complete, there is a choice either to work on a part of the existing code base, or to create your own isolated application that can be merged into the code base once stable. If you go for the latter, and decide to call your application ``devilry_component``:
 
 1. ``./src/``
 	1. Create the folder structure for your application (remember to replace the name):
@@ -21,7 +19,7 @@ The next step is to integrate the application into devilry:
 	1. Under ``[eggs]`` add ``devilry_component`` at the same indent-level as other names
 	2. Under ``[sources]`` 
              ``devilry_component = fs devilry_component ``
-             (dette angir plasseringen i filsystemet)
+             (``fs`` prefix tells buildout to fetch the source from the filesystem)
 
 4. ``./devilry_settings/default_settings.py``
 	1. add ``devilry_component`` to ``INSTALLED_APPS``
