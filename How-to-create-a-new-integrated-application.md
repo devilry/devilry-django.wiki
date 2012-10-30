@@ -60,7 +60,7 @@ When the last step is complete, your application will be a formal component of `
 
 
 
-Your application is live on [http://localhost:8000/django_prosjekt/](http://localhost:8000/django_prosjekt/)
+Your application is live on [http://localhost:8000/devilry_component/](http://localhost:8000/django_prosjekt/)
 Set up a minimal version of ``urls.py`` for your application:
 
 
