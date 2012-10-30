@@ -6,14 +6,20 @@ When the installation is complete, there is a choice either to work on a part of
 		2. create folder ``./src/devilry_component/devilry_component/static/``
 		3. create folder ``./src/devilry_component/devilry_component/templates/``
 
+
+
 2. ``./src/devilry_component/devilry_component/`` (easilly done with ``touch``-command)
 	1. create ``__init__.py``
 	2. create ``urls.py``
 	3. create ``models.py``
 
+
+
 The purpose of this folder structure is to force django to recognize it as a python module and a django application. Later, you can add all necessary files for it to function properly.
 
 The next step is to integrate the application into devilry:
+
+
 
 3. ``./buildout_base.cfg``
 	1. Under ``[eggs]`` add ``devilry_component`` at the same indent-level as other names
@@ -21,32 +27,47 @@ The next step is to integrate the application into devilry:
              ``devilry_component = fs devilry_component ``
              (``fs`` prefix tells buildout to fetch the source from the filesystem)
 
+
+
 4. ``./devilry_settings/default_settings.py``
 	1. add ``devilry_component`` to ``INSTALLED_APPS``
+
+
 
 5. ``./devilry_settings/default_urls.py``
 	1. make 
         ``(r'^devilry_component/', include('devilry_component.urls'))``, 
         a part of the tuple ``devilry_urls``. (don't forget the comma after the last element!)
 
+
+
 When the last step is complete, your application will be a formal component of ``devilry``. 
+
+
 
 6. ``./devenv/bin``
 	1. run ``buildout``-command
 	2. if you have added the models to model ``models.py``: 
-            1. run 
+            run 
                ``django_dev.py syncdb``
 	3. if you have added static files: 
-            1. run 
+            run 
                ``django_dev.py collectstatic -l`` (drop the ``-l``-parameter on windows)
+
+
 
 7. Run ``./devenv/bin/django_dev.py runserver``
 
-Your application is live on [http://localhost:8000/django_prosjekt/](http://localhost:8000/django_prosjekt/)
 
+
+Your application is live on [http://localhost:8000/django_prosjekt/](http://localhost:8000/django_prosjekt/)
 Set up a minimal version of ``urls.py`` for your application:
 
+
+
 8. ./src/devilry_component/devilry_component/urls.py
+
+
 
 ```
 # -*- coding: utf8 -*-
