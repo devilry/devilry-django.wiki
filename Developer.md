@@ -8,6 +8,7 @@
 * [[GIT help]]
 * [[How to write API documentation]]
 * [[Installing Python locally]]
+* [[How to create a new integrated application]]
 
 
 ## Communicating with Devilry from any programming language
