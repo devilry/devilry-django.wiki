@@ -15,7 +15,7 @@ In the drop down you select your criteria for qualification for final exams. See
 
 ### Preview
 You can preview the students that qualify for final exams using the _Show matching students_-button.
-**warning**: Searching in the list of matching students does not work, because the search resets all other filters on the list, including the preview of matching students.
+**warning**: Searching in the list of matching students does not work (search resets all other filters on the list, including the preview of matching students).
 
 ### Want to see the results of all your students when choosing criteria?
 Click the _View_-dropdown menu in the upper right corner of the grid, and select _Detailed_.
