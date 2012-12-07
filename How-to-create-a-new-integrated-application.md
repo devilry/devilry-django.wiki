@@ -70,7 +70,7 @@ Set up a minimal version of ``urls.py`` for your application:
 
 
 ```
-# -*- coding: utf8 -*-
+# -*- coding: utf-8 -*-
 
 from django.conf.urls.defaults import patterns, include, url
 from django.contrib.auth.decorators import login_required
