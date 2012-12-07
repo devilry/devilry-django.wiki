@@ -11,8 +11,9 @@
     - ``Configure interpreters`` -> ``Select virtualenv devenv/`` -> ``Select paths``:
         - Add ``devenv/parts/omelette/``
 - Project structure:
-    - Select ``devenv/parts/`` (and ``parts/`` any other ``*env/`` that you may have initialized).
-    - Click the Excluded button
+    - Exclude:
+        - ``devenv/parts/`` (and ``parts/`` any other ``*env/`` that you may have initialized).
+        - ``devenv/static/``
 - Django:
     - root:
         devenv/
