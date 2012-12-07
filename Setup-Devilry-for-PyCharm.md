@@ -1,4 +1,3 @@
-
 **NOTE:** This guide assumes that you have a working devenv/, where you can use ``bin/django_dev.py runserver`` without any errors.
  
 - Open the devilry repository root in PyCharm using ``File->Open directory``.
