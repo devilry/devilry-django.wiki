@@ -29,12 +29,12 @@ The next step is to integrate the application into devilry:
 
 
 
-4. ``./devilry_settings/default_settings.py``
+4. ``./devenv/settings/default_settings.py``
 	1. add ``devilry_component`` to ``INSTALLED_APPS``
 
 
 
-5. ``./devilry_settings/default_urls.py``
+5. ``./devenv/settings/deafult_urls.py``
 	1. make 
         ``(r'^devilry_component/', include('devilry_component.urls'))``, 
         a part of the tuple ``devilry_urls``. (don't forget the comma after the last element!)
@@ -45,8 +45,8 @@ When the last step is complete, your application will be a formal component of `
 
 
 
-6. ``./devenv/bin``
-	1. run ``buildout``-command
+6. ``./devenv/``
+	1. run ``./bin/buildout``-command
 	2. if you have added the models to model ``models.py``: 
             run 
                ``django_dev.py syncdb``
