@@ -66,6 +66,8 @@ Set up a minimal version of ``urls.py`` for your application:
 
 
 8. ./src/devilry_component/devilry_component/urls.py
+9. ./src/devilry_componen/setup.py
+10. ./src/devilry_componen/README.rst
 
 
 
@@ -93,9 +95,6 @@ def emptyview(request):
 
 
 urlpatterns = patterns('devilry_stats',
-                       url('^$', login_required(csrf_protect(ensure_csrf_cookie(AppView.as_view()))),
-                           name='devilry_stats'),
-                       # url('^rest/', include('devilry_stats.rest.urls')),
                        url('^emptytestview', emptyview), # NOTE: Only used for testing
                 )
 
