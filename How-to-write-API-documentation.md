@@ -23,28 +23,11 @@ We prefer a howto/examples in addition to API-docs (see `docs/grade-plugins.rst`
 Documentation lives `docs/`. Each topic is in a separate file. New files must
 be added to both _toctree_ and the overview in `index.rst`.
 
-## Required software
-
-For *Python* docs: You will need a newer version of [Sphinx](http://sphinx.pocoo.org/), at least version 1. Install with:
-
-    $ [sudo] easy_install -U Sphinx
-    
-For *JavaScript* docs: You will need the latest version of [JSDuck](https://github.com/nene/jsduck). Install with:
-
-    $ [sudo] gem install --pre jsduck
-
 ## Building the documentation
 
-### Python
-Run:
+If you have initialized the development environment as described in the README, building the docs is as simple as:
 
-    $ devilryadmin.py docs --openbrowser
+    $ cd devenv/
+    $ bin/sphinxbuilder
 
-to build the Python API docs and open the result in your default browser. Run devilryadmin.py without any arguments to see more docs commands.
-
-### JavaScript
-Run:
-
-    $ devilryadmin.py docs_js --openbrowser
-
-to build the JavaScript API docs and open the result in your default browser.
+Then open ``devenv/parts/docs/html/index.html`` in a browser.
