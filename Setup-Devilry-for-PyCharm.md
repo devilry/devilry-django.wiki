@@ -25,4 +25,4 @@
     - Assume:
         - Browser
     - Predefined:
-        - DevilrySettings,Ext,gettext,ugettext,ngettext
+        - DevilrySettings,Ext,gettext,ugettext,ngettext,interpolate
