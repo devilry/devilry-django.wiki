@@ -20,8 +20,8 @@ You can find lots of examples in the [devilry sourcecode](https://github.com/dev
 We prefer a howto/examples in addition to API-docs (see `docs/grade-plugins.rst` for an example.)
 
 ## How documentation is organized
-Documentation lives `docs/`. Each topic is in a separate file. New files must
-be added to both _toctree_ and the overview in `index.rst`.
+Documentation lives ``docs/``. Each topic is in a separate file. New files must
+be added to the _toctree_ almost at the bottom of ``docs/index.rst``.
 
 ## Building the documentation
 
