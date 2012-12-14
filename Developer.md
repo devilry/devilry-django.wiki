@@ -1,9 +1,8 @@
 ## Getting started
 * [[Getting started (for new developers)]]
+* [The devilry developer docs](http://devilry.readthedocs.org/) - especially the _Essential information for new developers_-section.
 * [[Setting up a Devilry development environment]]
 * [[How to contribute code to Devilry]]
-* [[How the devilry source is organized]]
-* [The devilry developer docs](http://devilry.readthedocs.org/)
 
 ## Help for specific tasks
 * [[GIT help]]
