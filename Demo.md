@@ -11,7 +11,7 @@ The password of all users in the demo is ``test``. We recommend that you try the
 Read the [demo database readme](https://github.com/devilry/devilry-django/blob/master/src/devilry/devilry/apps/developertools/management/commands/dev_autodb.readme.md) for more info about the available users in the demo. You can browse users using the superuser panel (as ``grandma``).
 
 ## Demo url
-http://ec2-79-125-30-153.eu-west-1.compute.amazonaws.com:3000/
+http://ec2-54-246-34-133.eu-west-1.compute.amazonaws.com:3000/
 
 ## I suddenly get permission denied on everything
 This most likely means that a database reset has been performed while you where logged in. Just refresh the page, and you should be asked to log in again (everything you have changed will be lost).
