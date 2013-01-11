@@ -1,9 +1,7 @@
 We sometimes have a demo running to make Devilry available to beta-testers. This wiki page is used to get the testers started with the demo.
 
 ## Demo url
-[Use the demo course generator](http://ec2-54-246-68-247.eu-west-1.compute.amazonaws.com/devilry_sandbox/createsubject-intro).
-
-or [login here](http://ec2-54-246-68-247.eu-west-1.compute.amazonaws.com/) with one of the [Users with predefined data](#predefined-data).
+**[Use the demo course generator](http://ec2-54-246-68-247.eu-west-1.compute.amazonaws.com/devilry_sandbox/createsubject-intro)** <small>or [login here](http://ec2-54-246-68-247.eu-west-1.compute.amazonaws.com/) with one of the [Users with predefined data](#predefined-data).</small>
 
 
 ## Please report any issues
