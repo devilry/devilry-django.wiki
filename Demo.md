@@ -1,17 +1,33 @@
 We sometimes have a demo running to make Devilry available to beta-testers. This wiki page is used to get the testers started with the demo.
 
 ## Demo url
-Go to:
-http://ec2-54-246-68-247.eu-west-1.compute.amazonaws.com/devilry_sandbox/createsubject-intro
+[Use the demo course generator](http://ec2-54-246-68-247.eu-west-1.compute.amazonaws.com/devilry_sandbox/createsubject-intro).
 
-or [login here](http://ec2-54-246-68-247.eu-west-1.compute.amazonaws.com/) with one of the [Users with predefined data][].
+or [login here](http://ec2-54-246-68-247.eu-west-1.compute.amazonaws.com/) with one of the [Users with predefined data](#predefined-data).
 
 
-## Current version and remaining issues/features
+## Please report any issues
+Please report any problems to our [issue tracker](https://github.com/devilry/devilry-django/issues).
+
+
+## Please try the Norwegian translation
+You can switch language at any time on the frontpage, or via the header (on any page).
+
+## Login as a student or examiner
+Users generated with the *demo course generator* has the same password and username (if the user is named ``april123``, the password is also ``april123``). You can see the usernames of your students and examiners if you select (from the frontpage):
+
+	Course administrator -> Test course XXXX -> Students
+	or
+	Course administrator -> Test course XXXX -> Examiners
+
+and look below their full name in the grid.
+
+
+## Current version
 The demo is currently running the development version of version 1.2.1, which is now in very late beta (almost RC). Some features are still missing. [Track our progress towards 1.2.1 in the issuetracker](https://github.com/devilry/devilry-django/issues/milestones).
 
 
-## Users with predefined data
+## <a name="predefined-data"/> Users with predefined data
 The password of all predefined users in the demo is ``test``. We recommend that you try the demo with these users:
 
 - ``thor`` (student, examiner and courseadmin) - Since the current release is focused on the subject admin UI, this is probably the user you want to be using.
