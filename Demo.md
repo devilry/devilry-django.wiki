@@ -8,6 +8,13 @@ We sometimes have a demo running to make Devilry available to beta-testers. This
 Please report any problems to our [issue tracker](https://github.com/devilry/devilry-django/issues).
 
 
+## What is new, and what is missing?
+The demo is currently running the development version of version 1.2.1, which is now in very late beta (almost RC). Read the [releasenotes for 1.2.1](http://devilry.readthedocs.org/en/latest/releasenotes-1.2.1.html) for a quick overview the new features.
+
+Some features are still missing, and some features are marked as BETA in the UI. [Track our progress towards 1.2.1 in the issuetracker](https://github.com/devilry/devilry-django/issues/milestones).
+
+
+
 ## Please try the Norwegian translation
 You can switch language at any time on the frontpage, or via the header (on any page).
 
@@ -19,10 +26,6 @@ Users generated with the *demo course generator* has the same password and usern
 	Course administrator -> Test course XXXX -> Examiners
 
 and look below their full name in the grid.
-
-
-## Current version
-The demo is currently running the development version of version 1.2.1, which is now in very late beta (almost RC). Some features are still missing. [Track our progress towards 1.2.1 in the issuetracker](https://github.com/devilry/devilry-django/issues/milestones).
 
 
 ## <a name="predefined-data"/> Users with predefined data
