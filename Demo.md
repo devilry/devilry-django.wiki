@@ -1,4 +1,4 @@
-We sometimes have a demo running to make Devilry available to beta-testers. This wiki page is used to get the testers started with the demo.
+We sometimes have a demo running to make Devilry available to beta-testers and people that want to try out Devilry. This wiki page is used to get the testers started with the demo.
 
 ## Demo url
 <big>**[Use the demo course generator](http://ec2-54-246-68-247.eu-west-1.compute.amazonaws.com/devilry_sandbox/createsubject-intro)**</big> <small>or [login here](http://ec2-54-246-68-247.eu-west-1.compute.amazonaws.com/) with one of the [Users with predefined data](#predefined-data).</small>
@@ -8,8 +8,8 @@ We sometimes have a demo running to make Devilry available to beta-testers. This
 Please report any problems to our [issue tracker](https://github.com/devilry/devilry-django/issues).
 
 
-## What is new, and what is missing?
-The demo is currently running the development version of version 1.2.1, which is now in very late beta (almost RC). Read the [releasenotes for 1.2.1](http://devilry.readthedocs.org/en/latest/releasenotes-1.2.1.html) for a quick overview the new features.
+## Demo version?
+The demo is currently running 1.2.1 stable.
 
 Some features are still missing, and some features are marked as BETA in the UI. [Track our progress towards 1.2.1 in the issuetracker](https://github.com/devilry/devilry-django/issues/milestones).
 
