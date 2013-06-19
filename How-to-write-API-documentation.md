@@ -17,7 +17,7 @@ You can find lots of examples in the [devilry sourcecode](https://github.com/dev
 `docs/core.models.rst`, which documents [devilry.apps.core.models](https://github.com/devilry/devilry-django/blob/master/devilry/apps/core/models.py), is a good example.
 
 ## Guidelines
-We prefer a howto/examples in addition to API-docs (see `docs/grade-plugins.rst` for an example.)
+We prefer a howto/examples in addition to API-docs (see `docs/devilry_qualifiesforexam.rst` for an example.)
 
 ## How documentation is organized
 Documentation lives ``docs/``. Each topic is in a separate file. New files must
