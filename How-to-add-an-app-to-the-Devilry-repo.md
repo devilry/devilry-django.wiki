@@ -1,7 +1,7 @@
 - Create an app by copying ``src/devilry_exampleapp/``
-- Add the app to ``development-base.cfg``::
+- Add the app to ``development-base.cfg``:
 
-	[sources]
-	...
-	myapp = fs myapp
+    [sources]
+    ...
+    myapp = fs myapp
 
