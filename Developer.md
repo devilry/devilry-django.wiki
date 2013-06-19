@@ -9,6 +9,7 @@
 * [[Installing Python locally]]
 * [[How to create a new integrated application]]
 * [[How to convert from markdown to reStructuredText]]
+* [[How to add an app to the Devilry repo]]
 
 
 ## Communicating with Devilry from any programming language
