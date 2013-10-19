@@ -16,4 +16,4 @@ _Please add a link to your own client libraries here_
 
 If it is a simple script, you can just paste it into a wiki page, and add a link to the page in the list below. Larger projects can just add a download link to the list.
 
-* _link to my cool Devilry script here_
+* https://github.com/devilry/devilry-cliscripts
