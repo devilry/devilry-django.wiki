@@ -8,7 +8,6 @@ Put this in .bashrc
     export PATH=${HOME}/bin:$PATH  
 
 ## Setting up Python 2.7.2
-99% of Devilry works on Python 2.5.x (which is the version installed globally at IFI), but the last bit only works from 2.7.2.
 
     $ cd /tmp
     $ wget http://www.python.org/ftp/python/2.7.2/Python-2.7.2.tar.bz2
