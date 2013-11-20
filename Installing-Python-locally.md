@@ -21,3 +21,11 @@ Test it!
 
     $ python --version
     Python 2.7.2
+    
+## Install PIP
+If you want to install anything in your new python install, you will have to install pip: http://www.pip-installer.org/en/latest/installing.html.
+
+## Install virtualenv
+As long as you have installed PIP, all you need is:
+
+    $ pip install virtualenv
