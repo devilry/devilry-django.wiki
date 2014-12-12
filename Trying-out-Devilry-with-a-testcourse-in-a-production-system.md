@@ -75,7 +75,7 @@ Here you have the full overview of all students on the assignments. Your newly u
 
 1. Open a new browser window/tab.
 2. Go to the devilry frontpage.
-3. Select **Course administrator** -> **<your testcourse>** -> **<your testassignment>** -> **Deadlines**.
+3. Select **Course administrator** -> **#your testcourse#** -> **#your testassignment#** -> **Deadlines**.
 4. Click the deadline to expand it.
 5. Click **Edit/move**.
 6. Set the deadline to one minute ago.
