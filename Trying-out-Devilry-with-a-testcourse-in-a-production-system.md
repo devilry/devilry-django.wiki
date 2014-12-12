@@ -18,7 +18,7 @@ You will probably get a testsemester with no students or examiners. This means t
 1. Add students to your semester.
 2. Add examiners on the semester.
 
-NOTE: All of this is usually synced automatically into the system by system administrators.
+NOTE: All of this is usually synced automatically into the system by system administrators, but you have to do this manually when testing the system.
 
 
 ### Find the semester page for the testsemester
