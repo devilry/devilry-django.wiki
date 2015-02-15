@@ -4,7 +4,7 @@ _restructured text_-directives. All of this is documented on the [Sphinx website
 
 
 ## Learn by example
-[[Sphinx-restructure-text-by-example]]
+[[Sphinx restructure text by example|Sphinx-restructure-text-by-example]]
 
 ## Link to relevant docs
 
