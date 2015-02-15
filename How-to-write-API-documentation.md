@@ -32,3 +32,26 @@ If you have initialized the development environment as described in the README, 
     $ fab docs
 
 Then open ``not_for_deploy/docs/_build/index.html`` in a browser.
+
+
+## Heading structure
+You should use the following heading structure:
+```rest
+##############
+Document title
+##############
+Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+
+*******************
+First level heading
+*******************
+Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+
+Second level heading
+====================
+Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+
+Third level heading
+-------------------
+Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+```
