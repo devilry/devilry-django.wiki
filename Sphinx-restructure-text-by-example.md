@@ -1,6 +1,6 @@
 ## Paragraphs and inline formatting
 ```rest
-A normal paragraph with **bold** and _italic_ text.
+A normal paragraph with **bold** and *italic* text.
 
 Another paragraph, this one `has a  link <http://example.com`_.
 ```
