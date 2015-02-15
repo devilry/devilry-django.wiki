@@ -55,3 +55,4 @@ Third level heading
 -------------------
 Lorem ipsum dolor sit amet, consectetur adipiscing elit.
 ```
+NOTE: This heading structure is not used for all our docs yet, but should be used for all new documentation.
