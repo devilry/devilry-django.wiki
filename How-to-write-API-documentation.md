@@ -17,7 +17,7 @@ You can find lots of examples in the [devilry sourcecode](https://github.com/dev
 `docs/core.models.rst`, which documents ``devilry.apps.core.models`` is a good example.
 
 ## Guidelines
-We prefer a howto/examples in addition to API-docs (see `docs/devilry_qualifiesforexam.rst` for an example.)
+We prefer a howto/examples in addition to API-docs. See `not_for_deploy/docs/developer/devilry_qualifiesforexam.rst` for an example. Note that you can use autodoc to generate API docs from code instead of writing it all like we do in ``devilry_qualifiesforexam.rst``.
 
 ## How documentation is organized
 Documentation lives ``not_for_deploy/docs/``. We have a folder for users, systadmins and developers. Within these directories, each topic is in a separate file. New files must be added to a _toctree_ in the ``index.rst`` file of their folder.
