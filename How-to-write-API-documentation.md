@@ -14,7 +14,7 @@ module is:
 * [How to cross link Python code](http://sphinx.pocoo.org/domains.html#cross-referencing-python-objects). Note that the :py domain is default, so you do not have to prefix with ``:py``.
 
 You can find lots of examples in the [devilry sourcecode](https://github.com/devilry/devilry-django).
-`docs/core.models.rst`, which documents [devilry.apps.core.models](https://github.com/devilry/devilry-django/blob/master/devilry/apps/core/models.py), is a good example.
+`docs/core.models.rst`, which documents [devilry.apps.core.models.AssignmentGroup](https://github.com/devilry/devilry-django/blob/master/devilry/apps/core/models/assignment_group.py), is a good example.
 
 ## Guidelines
 We prefer a howto/examples in addition to API-docs (see `docs/devilry_qualifiesforexam.rst` for an example.)
