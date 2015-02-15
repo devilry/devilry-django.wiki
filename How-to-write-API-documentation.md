@@ -20,14 +20,14 @@ You can find lots of examples in the [devilry sourcecode](https://github.com/dev
 We prefer a howto/examples in addition to API-docs (see `docs/devilry_qualifiesforexam.rst` for an example.)
 
 ## How documentation is organized
-Documentation lives ``docs/``. Each topic is in a separate file. New files must
-be added to the _toctree_ almost at the bottom of ``docs/index.rst``.
+Documentation lives ``not_for_deploy/docs/``. We have a folder for users, systadmins and developers. Within these directories, each topic is in a separate file. New files must be added to a _toctree_ in the ``index.rst`` file of their folder.
 
 ## Building the documentation
 
 If you have initialized the development environment as described in the README, building the docs is as simple as:
 
-    $ cd devenv/
-    $ bin/sphinxbuilder
+    $ workon devilry-django
+    $ cd not_for_deploy/docs
+    $ fab docs
 
-Then open ``devenv/parts/docs/html/index.html`` in a browser.
+Then open ``not_for_deploy/docs/_build/index.html`` in a browser.
