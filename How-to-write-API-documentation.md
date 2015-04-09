@@ -19,6 +19,7 @@ module is:
 * [Showing code examples](http://sphinx.pocoo.org/markup/code.html)
 * [How to cross link Python code](http://sphinx.pocoo.org/domains.html#cross-referencing-python-objects). Note that the :py domain is default, so you do not have to prefix with ``:py``.
 * [sphinx.ext.autodoc – Include documentation from docstrings](http://sphinx-doc.org/ext/autodoc.html).
+* [sphinx.ext.napolon - How to write more readable docstrings](http://sphinx-doc.org/latest/ext/napoleon.html). We use the google style.
 
 You can find lots of examples in the [devilry sourcecode](https://github.com/devilry/devilry-django).
 `docs/developer/core.models.rst`, which documents ``devilry.apps.core.models`` is a good example.
