@@ -1,7 +1,5 @@
 Welcome to the Devilry wiki.
 
-Documentation for regular users have been migrated to the [devilry-userdoc](https://devilry-userdoc.readthedocs.org) project. If you miss anything that used to be in the wiki, you can still find the pages via the Pages-tab above.
-
 Our website <http://devilry.org> should always be the starting point when looking for documentation, so please forward users there instead of directly to the Wiki.
 
 ## Please contribute
