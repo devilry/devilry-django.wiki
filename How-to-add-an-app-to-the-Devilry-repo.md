@@ -1,3 +1,5 @@
+**WARNING: This page is outdated**
+
 ## Set up an app in the ``src/`` directory
 
 1. Create an app by copying ``src/devilry_exampleapp/``
