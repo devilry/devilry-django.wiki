@@ -6,7 +6,7 @@
 
 If we consider your code stable and useful enough, we will merge it into the
 devilry sourcecode. It is important to understand that we might not accept your
-code (for various) reasons, so you should probably message us your idea before
+code (for various reasons), so you should probably message us your idea before
 you start coding. You should also be prepared to have to go a couple of rounds
 of reviews before we accept your code, especially if it is a big change.
 
