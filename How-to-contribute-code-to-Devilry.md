@@ -19,3 +19,7 @@ restrictions:
 - Use spaces-only for indentation.
 - Write [tests](http://docs.djangoproject.com/en/dev/topics/testing/). We do not accept new code into the repository without tests.
 - Read [[How to write API documentation]].
+
+## Examples/inspiration
+- https://github.com/devilry/devilry-django/pull/754 (This one is perfect, with tests and clean working code).
+- https://github.com/devilry/devilry-django/pull/266 (Notice that this request required a bit of back and forth, but it was accepted after some adjustments)
