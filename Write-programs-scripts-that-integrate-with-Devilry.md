@@ -1,3 +1,9 @@
+## Outdated warning
+Much of the information on this page is outdated. We will create new REST APIs better suited for third party intergrations in the future.
+
+
+***
+
 **Anything** you can do using the web-interface can be scripted using the RESTful web service API.
 
 * [Official RESTful Python bindings](https://github.com/devilry/devilryrestfullib/wiki)
